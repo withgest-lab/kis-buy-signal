@@ -761368,10 +761368,10 @@
       "name": "삼성전자",
       "currency": "KRW",
       "date": "2026-11-27",
-      "close": 179500.0,
-      "pct_chg": 4.79,
+      "close": 179100.0,
+      "pct_chg": 4.55,
       "market_regime": "하락장",
-      "depth": -0.5048,
+      "depth": -0.5059,
       "rolling_high": 362500.0,
       "stage": 3,
       "percentiles": {
@@ -761387,21 +761387,21 @@
       "is_record_drawdown": false,
       "timeframes": {
         "daily": {
-          "rsi": 39.2,
+          "rsi": 38.9,
           "mfi": 50.1,
           "divergence": false,
           "rsi_oversold": false,
           "mfi_oversold": false
         },
         "weekly": {
-          "rsi": 37.7,
+          "rsi": 37.6,
           "mfi": 28.6,
           "divergence": true,
           "rsi_oversold": false,
           "mfi_oversold": false
         },
         "monthly": {
-          "rsi": 51.9,
+          "rsi": 51.8,
           "mfi": 61.9,
           "divergence": false,
           "rsi_oversold": false,
@@ -761415,10 +761415,10 @@
       "name": "현대차",
       "currency": "KRW",
       "date": "2026-11-27",
-      "close": 270500.0,
-      "pct_chg": 4.44,
+      "close": 269000.0,
+      "pct_chg": 3.86,
       "market_regime": "하락장",
-      "depth": -0.6393,
+      "depth": -0.6413,
       "rolling_high": 750000.0,
       "stage": 3,
       "percentiles": {
@@ -761434,21 +761434,21 @@
       "is_record_drawdown": false,
       "timeframes": {
         "daily": {
-          "rsi": 45.6,
+          "rsi": 44.9,
           "mfi": 54.5,
           "divergence": false,
           "rsi_oversold": false,
           "mfi_oversold": false
         },
         "weekly": {
-          "rsi": 32.7,
+          "rsi": 32.4,
           "mfi": 5.2,
           "divergence": false,
           "rsi_oversold": false,
           "mfi_oversold": true
         },
         "monthly": {
-          "rsi": 46.1,
+          "rsi": 46.0,
           "mfi": 67.9,
           "divergence": false,
           "rsi_oversold": false,
@@ -761462,10 +761462,10 @@
       "name": "기아",
       "currency": "KRW",
       "date": "2026-11-27",
-      "close": 95100.0,
-      "pct_chg": 1.49,
+      "close": 94700.0,
+      "pct_chg": 1.07,
       "market_regime": "하락장",
-      "depth": -0.5383,
+      "depth": -0.5403,
       "rolling_high": 206000.0,
       "stage": 3,
       "percentiles": {
@@ -761481,21 +761481,21 @@
       "is_record_drawdown": false,
       "timeframes": {
         "daily": {
-          "rsi": 45.2,
+          "rsi": 44.5,
           "mfi": 30.6,
           "divergence": false,
           "rsi_oversold": false,
           "mfi_oversold": false
         },
         "weekly": {
-          "rsi": 34.7,
+          "rsi": 34.4,
           "mfi": 13.0,
           "divergence": false,
           "rsi_oversold": false,
           "mfi_oversold": true
         },
         "monthly": {
-          "rsi": 43.3,
+          "rsi": 43.2,
           "mfi": 47.1,
           "divergence": false,
           "rsi_oversold": false,
@@ -761509,10 +761509,10 @@
       "name": "삼성바이오로직스",
       "currency": "KRW",
       "date": "2026-11-27",
-      "close": 1347000.0,
-      "pct_chg": 0.75,
+      "close": 1351000.0,
+      "pct_chg": 1.05,
       "market_regime": "하락장",
-      "depth": -0.3092,
+      "depth": -0.3071,
       "rolling_high": 1949873.0,
       "stage": 3,
       "percentiles": {
@@ -761528,21 +761528,21 @@
       "is_record_drawdown": false,
       "timeframes": {
         "daily": {
-          "rsi": 45.4,
+          "rsi": 45.9,
           "mfi": 20.3,
           "divergence": false,
           "rsi_oversold": false,
           "mfi_oversold": false
         },
         "weekly": {
-          "rsi": 44.0,
+          "rsi": 44.2,
           "mfi": 38.1,
           "divergence": false,
           "rsi_oversold": false,
           "mfi_oversold": false
         },
         "monthly": {
-          "rsi": 45.8,
+          "rsi": 45.9,
           "mfi": 46.5,
           "divergence": false,
           "rsi_oversold": false,
@@ -761556,10 +761556,10 @@
       "name": "NAVER",
       "currency": "KRW",
       "date": "2026-11-27",
-      "close": 164000.0,
-      "pct_chg": 2.37,
+      "close": 163400.0,
+      "pct_chg": 2.0,
       "market_regime": "하락장",
-      "depth": -0.6388,
+      "depth": -0.6401,
       "rolling_high": 454000.0,
       "stage": 3,
       "percentiles": {
@@ -761575,14 +761575,14 @@
       "is_record_drawdown": false,
       "timeframes": {
         "daily": {
-          "rsi": 42.6,
+          "rsi": 42.1,
           "mfi": 38.9,
           "divergence": false,
           "rsi_oversold": false,
           "mfi_oversold": false
         },
         "weekly": {
-          "rsi": 35.6,
+          "rsi": 35.3,
           "mfi": 21.5,
           "divergence": false,
           "rsi_oversold": false,
@@ -761603,10 +761603,10 @@
       "name": "카카오",
       "currency": "KRW",
       "date": "2026-11-27",
-      "close": 31300.0,
-      "pct_chg": 3.64,
+      "close": 31050.0,
+      "pct_chg": 2.81,
       "market_regime": "하락장",
-      "depth": -0.8153,
+      "depth": -0.8168,
       "rolling_high": 169500.0,
       "stage": 3,
       "percentiles": {
@@ -761622,21 +761622,21 @@
       "is_record_drawdown": false,
       "timeframes": {
         "daily": {
-          "rsi": 50.4,
+          "rsi": 49.1,
           "mfi": 55.0,
           "divergence": false,
           "rsi_oversold": false,
           "mfi_oversold": false
         },
         "weekly": {
-          "rsi": 36.0,
-          "mfi": 20.3,
+          "rsi": 35.1,
+          "mfi": 20.4,
           "divergence": false,
           "rsi_oversold": false,
           "mfi_oversold": false
         },
         "monthly": {
-          "rsi": 36.8,
+          "rsi": 36.5,
           "mfi": 43.7,
           "divergence": false,
           "rsi_oversold": false,
@@ -761650,10 +761650,10 @@
       "name": "POSCO홀딩스",
       "currency": "KRW",
       "date": "2026-11-27",
-      "close": 258000.0,
-      "pct_chg": 3.82,
+      "close": 258500.0,
+      "pct_chg": 4.02,
       "market_regime": "하락장",
-      "depth": -0.6627,
+      "depth": -0.6621,
       "rolling_high": 765000.0,
       "stage": 3,
       "percentiles": {
@@ -761669,21 +761669,21 @@
       "is_record_drawdown": true,
       "timeframes": {
         "daily": {
-          "rsi": 43.6,
+          "rsi": 43.9,
           "mfi": 33.0,
           "divergence": false,
           "rsi_oversold": false,
           "mfi_oversold": false
         },
         "weekly": {
-          "rsi": 34.6,
-          "mfi": 26.4,
+          "rsi": 34.8,
+          "mfi": 26.3,
           "divergence": false,
           "rsi_oversold": false,
           "mfi_oversold": false
         },
         "monthly": {
-          "rsi": 42.9,
+          "rsi": 43.0,
           "mfi": 65.7,
           "divergence": false,
           "rsi_oversold": false,
@@ -761697,10 +761697,10 @@
       "name": "LG화학",
       "currency": "KRW",
       "date": "2026-11-27",
-      "close": 219000.0,
-      "pct_chg": 5.04,
+      "close": 220500.0,
+      "pct_chg": 5.76,
       "market_regime": "하락장",
-      "depth": -0.787,
+      "depth": -0.7855,
       "rolling_high": 1028000.0,
       "stage": 3,
       "percentiles": {
@@ -761716,21 +761716,21 @@
       "is_record_drawdown": true,
       "timeframes": {
         "daily": {
-          "rsi": 46.6,
+          "rsi": 47.3,
           "mfi": 36.9,
           "divergence": false,
           "rsi_oversold": false,
           "mfi_oversold": false
         },
         "weekly": {
-          "rsi": 38.7,
+          "rsi": 39.1,
           "mfi": 35.3,
           "divergence": false,
           "rsi_oversold": false,
           "mfi_oversold": false
         },
         "monthly": {
-          "rsi": 41.0,
+          "rsi": 41.1,
           "mfi": 54.1,
           "divergence": false,
           "rsi_oversold": false,
@@ -761744,10 +761744,10 @@
       "name": "현대모비스",
       "currency": "KRW",
       "date": "2026-11-27",
-      "close": 340000.0,
-      "pct_chg": 3.19,
+      "close": 339000.0,
+      "pct_chg": 2.88,
       "market_regime": "하락장",
-      "depth": -0.5573,
+      "depth": -0.5586,
       "rolling_high": 768000.0,
       "stage": 3,
       "percentiles": {
@@ -761763,21 +761763,21 @@
       "is_record_drawdown": false,
       "timeframes": {
         "daily": {
-          "rsi": 47.5,
-          "mfi": 51.6,
+          "rsi": 47.2,
+          "mfi": 48.1,
           "divergence": false,
           "rsi_oversold": false,
           "mfi_oversold": false
         },
         "weekly": {
-          "rsi": 39.3,
+          "rsi": 39.1,
           "mfi": 20.4,
           "divergence": false,
           "rsi_oversold": false,
           "mfi_oversold": false
         },
         "monthly": {
-          "rsi": 48.3,
+          "rsi": 48.2,
           "mfi": 58.5,
           "divergence": false,
           "rsi_oversold": false,
@@ -761791,10 +761791,10 @@
       "name": "한화에어로스페이스",
       "currency": "KRW",
       "date": "2026-11-27",
-      "close": 661000.0,
-      "pct_chg": 5.42,
+      "close": 663000.0,
+      "pct_chg": 5.74,
       "market_regime": "하락장",
-      "depth": -0.5699,
+      "depth": -0.5686,
       "rolling_high": 1537000.0,
       "stage": 3,
       "percentiles": {
@@ -761810,21 +761810,21 @@
       "is_record_drawdown": false,
       "timeframes": {
         "daily": {
-          "rsi": 44.1,
+          "rsi": 44.4,
           "mfi": 61.2,
           "divergence": false,
           "rsi_oversold": false,
           "mfi_oversold": false
         },
         "weekly": {
-          "rsi": 34.8,
+          "rsi": 34.9,
           "mfi": 15.8,
           "divergence": false,
           "rsi_oversold": false,
           "mfi_oversold": true
         },
         "monthly": {
-          "rsi": 44.8,
+          "rsi": 44.9,
           "mfi": 49.3,
           "divergence": false,
           "rsi_oversold": false,
@@ -761838,10 +761838,10 @@
       "name": "HD현대중공업",
       "currency": "KRW",
       "date": "2026-11-27",
-      "close": 250000.0,
-      "pct_chg": 4.82,
+      "close": 250500.0,
+      "pct_chg": 5.03,
       "market_regime": "하락장",
-      "depth": -0.6644,
+      "depth": -0.6638,
       "rolling_high": 745000.0,
       "stage": 3,
       "percentiles": {
@@ -761857,14 +761857,14 @@
       "is_record_drawdown": true,
       "timeframes": {
         "daily": {
-          "rsi": 36.4,
+          "rsi": 36.6,
           "mfi": 51.9,
           "divergence": false,
           "rsi_oversold": false,
           "mfi_oversold": false
         },
         "weekly": {
-          "rsi": 25.4,
+          "rsi": 25.5,
           "mfi": 16.0,
           "divergence": false,
           "rsi_oversold": true,
@@ -761932,10 +761932,10 @@
       "name": "두산에너빌리티",
       "currency": "KRW",
       "date": "2026-11-27",
-      "close": 44100.0,
-      "pct_chg": 8.89,
+      "close": 43900.0,
+      "pct_chg": 8.4,
       "market_regime": "하락장",
-      "depth": -0.685,
+      "depth": -0.6864,
       "rolling_high": 140003.0,
       "stage": 3,
       "percentiles": {
@@ -761951,14 +761951,14 @@
       "is_record_drawdown": true,
       "timeframes": {
         "daily": {
-          "rsi": 39.7,
+          "rsi": 39.2,
           "mfi": 50.8,
           "divergence": false,
           "rsi_oversold": false,
           "mfi_oversold": false
         },
         "weekly": {
-          "rsi": 33.6,
+          "rsi": 33.5,
           "mfi": 28.5,
           "divergence": false,
           "rsi_oversold": false,
@@ -762233,15 +762233,15 @@
       "is_record_drawdown": false,
       "timeframes": {
         "daily": {
-          "rsi": 26.4,
-          "mfi": 22.7,
+          "rsi": 25.3,
+          "mfi": 22.6,
           "divergence": false,
           "rsi_oversold": true,
           "mfi_oversold": false
         },
         "weekly": {
-          "rsi": 34.1,
-          "mfi": 40.7,
+          "rsi": 33.9,
+          "mfi": 40.6,
           "divergence": false,
           "rsi_oversold": false,
           "mfi_oversold": false
@@ -763718,10 +763718,10 @@
       "name": "SK하이닉스",
       "currency": "KRW",
       "date": "2026-11-27",
-      "close": 1111000.0,
-      "pct_chg": 5.51,
+      "close": 1110000.0,
+      "pct_chg": 5.41,
       "market_regime": "하락장",
-      "depth": -0.6194,
+      "depth": -0.6197,
       "rolling_high": 2919000.0,
       "stage": 2,
       "percentiles": {
@@ -763737,7 +763737,7 @@
       "is_record_drawdown": false,
       "timeframes": {
         "daily": {
-          "rsi": 42.2,
+          "rsi": 42.1,
           "mfi": 56.4,
           "divergence": false,
           "rsi_oversold": false,
@@ -763765,10 +763765,10 @@
       "name": "KB금융",
       "currency": "KRW",
       "date": "2026-11-27",
-      "close": 145500.0,
-      "pct_chg": 0.14,
+      "close": 145000.0,
+      "pct_chg": -0.21,
       "market_regime": "하락장",
-      "depth": -0.2186,
+      "depth": -0.2213,
       "rolling_high": 186200.0,
       "stage": 2,
       "percentiles": {
@@ -763784,21 +763784,21 @@
       "is_record_drawdown": false,
       "timeframes": {
         "daily": {
-          "rsi": 40.0,
+          "rsi": 39.5,
           "mfi": 29.3,
           "divergence": false,
           "rsi_oversold": false,
           "mfi_oversold": false
         },
         "weekly": {
-          "rsi": 40.6,
+          "rsi": 40.4,
           "mfi": 50.8,
           "divergence": true,
           "rsi_oversold": false,
           "mfi_oversold": false
         },
         "monthly": {
-          "rsi": 57.7,
+          "rsi": 57.5,
           "mfi": 64.7,
           "divergence": false,
           "rsi_oversold": false,
@@ -763812,10 +763812,10 @@
       "name": "신한지주",
       "currency": "KRW",
       "date": "2026-11-27",
-      "close": 84000.0,
-      "pct_chg": -0.83,
+      "close": 83900.0,
+      "pct_chg": -0.94,
       "market_regime": "하락장",
-      "depth": -0.267,
+      "depth": -0.2679,
       "rolling_high": 114600.0,
       "stage": 2,
       "percentiles": {
@@ -763831,14 +763831,14 @@
       "is_record_drawdown": false,
       "timeframes": {
         "daily": {
-          "rsi": 40.0,
+          "rsi": 39.8,
           "mfi": 43.0,
           "divergence": false,
           "rsi_oversold": false,
           "mfi_oversold": false
         },
         "weekly": {
-          "rsi": 37.2,
+          "rsi": 37.1,
           "mfi": 35.0,
           "divergence": false,
           "rsi_oversold": false,
@@ -763906,10 +763906,10 @@
       "name": "SK이노베이션",
       "currency": "KRW",
       "date": "2026-11-27",
-      "close": 96500.0,
-      "pct_chg": 3.88,
+      "close": 96000.0,
+      "pct_chg": 3.34,
       "market_regime": "하락장",
-      "depth": -0.6911,
+      "depth": -0.6927,
       "rolling_high": 312404.0,
       "stage": 2,
       "percentiles": {
@@ -763925,21 +763925,21 @@
       "is_record_drawdown": false,
       "timeframes": {
         "daily": {
-          "rsi": 35.5,
+          "rsi": 34.9,
           "mfi": 33.2,
           "divergence": false,
           "rsi_oversold": false,
           "mfi_oversold": false
         },
         "weekly": {
-          "rsi": 38.6,
+          "rsi": 38.4,
           "mfi": 45.6,
           "divergence": false,
           "rsi_oversold": false,
           "mfi_oversold": false
         },
         "monthly": {
-          "rsi": 45.0,
+          "rsi": 44.9,
           "mfi": 57.9,
           "divergence": false,
           "rsi_oversold": false,
@@ -767070,32 +767070,32 @@
       "name": "LG에너지솔루션",
       "currency": "KRW",
       "date": "2026-11-27",
-      "close": 316000.0,
-      "pct_chg": 4.64,
+      "close": 316500.0,
+      "pct_chg": 4.8,
       "market_regime": "하락장",
       "depth": 0.0,
-      "rolling_high": 316000.0,
+      "rolling_high": 316500.0,
       "stage": 0,
       "percentiles": null,
       "episode_count": 0,
       "is_record_drawdown": false,
       "timeframes": {
         "daily": {
-          "rsi": 44.1,
+          "rsi": 44.3,
           "mfi": 11.0,
           "divergence": false,
           "rsi_oversold": false,
           "mfi_oversold": true
         },
         "weekly": {
-          "rsi": 41.0,
+          "rsi": 41.1,
           "mfi": 34.3,
           "divergence": false,
           "rsi_oversold": false,
           "mfi_oversold": false
         },
         "monthly": {
-          "rsi": 42.5,
+          "rsi": 42.6,
           "mfi": 47.9,
           "divergence": false,
           "rsi_oversold": false,
@@ -767109,10 +767109,10 @@
       "name": "하나금융지주",
       "currency": "KRW",
       "date": "2026-11-27",
-      "close": 118400.0,
-      "pct_chg": -0.67,
+      "close": 118200.0,
+      "pct_chg": -0.84,
       "market_regime": "하락장",
-      "depth": -0.1591,
+      "depth": -0.1605,
       "rolling_high": 140800.0,
       "stage": 0,
       "percentiles": {
@@ -767128,21 +767128,21 @@
       "is_record_drawdown": false,
       "timeframes": {
         "daily": {
-          "rsi": 44.5,
+          "rsi": 44.2,
           "mfi": 65.1,
           "divergence": false,
           "rsi_oversold": false,
           "mfi_oversold": false
         },
         "weekly": {
-          "rsi": 45.6,
+          "rsi": 45.4,
           "mfi": 45.7,
           "divergence": false,
           "rsi_oversold": false,
           "mfi_oversold": false
         },
         "monthly": {
-          "rsi": 61.1,
+          "rsi": 61.0,
           "mfi": 63.4,
           "divergence": false,
           "rsi_oversold": false,
