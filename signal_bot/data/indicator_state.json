@@ -1820,9 +1820,9 @@
   },
   "CRM": {
     "daily": {
-      "rsi_oversold": false,
+      "rsi_oversold": true,
       "mfi_oversold": false,
-      "divergence": false
+      "divergence": true
     },
     "weekly": {
       "rsi_oversold": false,
@@ -1854,8 +1854,8 @@
   },
   "NOW": {
     "daily": {
-      "rsi_oversold": false,
-      "mfi_oversold": false,
+      "rsi_oversold": true,
+      "mfi_oversold": true,
       "divergence": false
     },
     "weekly": {
@@ -2280,7 +2280,7 @@
   "GLD": {
     "daily": {
       "rsi_oversold": false,
-      "mfi_oversold": true,
+      "mfi_oversold": false,
       "divergence": false
     },
     "weekly": {
