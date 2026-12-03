@@ -788758,10 +788758,10 @@
       "name": "Semiconductor ETF",
       "currency": "USD",
       "date": "2026-12-03",
-      "close": 147.05,
-      "pct_chg": 4.18,
+      "close": 147.61,
+      "pct_chg": 4.57,
       "market_regime": "횡보장",
-      "depth": -0.326,
+      "depth": -0.3235,
       "rolling_high": 218.19,
       "stage": 3,
       "percentiles": {
@@ -788777,21 +788777,21 @@
       "is_record_drawdown": false,
       "timeframes": {
         "daily": {
-          "rsi": 50.4,
+          "rsi": 50.7,
           "mfi": 39.0,
           "divergence": false,
           "rsi_oversold": false,
           "mfi_oversold": false
         },
         "weekly": {
-          "rsi": 45.6,
+          "rsi": 45.8,
           "mfi": 49.4,
           "divergence": false,
           "rsi_oversold": false,
           "mfi_oversold": false
         },
         "monthly": {
-          "rsi": 56.2,
+          "rsi": 56.3,
           "mfi": 40.7,
           "divergence": false,
           "rsi_oversold": false,
@@ -788805,10 +788805,10 @@
       "name": "ARK Innovation ETF",
       "currency": "USD",
       "date": "2026-12-03",
-      "close": 74.61,
-      "pct_chg": -0.24,
+      "close": 74.75,
+      "pct_chg": -0.05,
       "market_regime": "횡보장",
-      "depth": -0.5196,
+      "depth": -0.5187,
       "rolling_high": 155.3,
       "stage": 3,
       "percentiles": {
@@ -788824,21 +788824,21 @@
       "is_record_drawdown": true,
       "timeframes": {
         "daily": {
-          "rsi": 49.8,
+          "rsi": 50.1,
           "mfi": 35.8,
           "divergence": false,
           "rsi_oversold": false,
           "mfi_oversold": false
         },
         "weekly": {
-          "rsi": 46.0,
+          "rsi": 46.1,
           "mfi": 32.4,
           "divergence": false,
           "rsi_oversold": false,
           "mfi_oversold": false
         },
         "monthly": {
-          "rsi": 52.0,
+          "rsi": 52.1,
           "mfi": 28.0,
           "divergence": false,
           "rsi_oversold": false,
@@ -788852,10 +788852,10 @@
       "name": "Metals & Mining ETF",
       "currency": "USD",
       "date": "2026-12-03",
-      "close": 91.23,
-      "pct_chg": 0.65,
+      "close": 91.79,
+      "pct_chg": 1.27,
       "market_regime": "횡보장",
-      "depth": -0.3123,
+      "depth": -0.308,
       "rolling_high": 132.65,
       "stage": 3,
       "percentiles": {
@@ -788871,21 +788871,21 @@
       "is_record_drawdown": false,
       "timeframes": {
         "daily": {
-          "rsi": 48.4,
+          "rsi": 49.4,
           "mfi": 45.8,
           "divergence": false,
           "rsi_oversold": false,
           "mfi_oversold": false
         },
         "weekly": {
-          "rsi": 39.7,
+          "rsi": 40.3,
           "mfi": 29.9,
           "divergence": false,
           "rsi_oversold": false,
           "mfi_oversold": false
         },
         "monthly": {
-          "rsi": 50.2,
+          "rsi": 50.5,
           "mfi": 44.6,
           "divergence": false,
           "rsi_oversold": false,
@@ -788899,10 +788899,10 @@
       "name": "Semiconductor ETF(SMH)",
       "currency": "USD",
       "date": "2026-12-03",
-      "close": 468.06,
-      "pct_chg": 2.78,
+      "close": 470.0,
+      "pct_chg": 3.2,
       "market_regime": "횡보장",
-      "depth": -0.3003,
+      "depth": -0.2974,
       "rolling_high": 668.91,
       "stage": 3,
       "percentiles": {
@@ -788918,21 +788918,21 @@
       "is_record_drawdown": false,
       "timeframes": {
         "daily": {
-          "rsi": 47.8,
+          "rsi": 48.2,
           "mfi": 36.9,
           "divergence": false,
           "rsi_oversold": false,
           "mfi_oversold": false
         },
         "weekly": {
-          "rsi": 43.6,
+          "rsi": 43.9,
           "mfi": 42.5,
           "divergence": false,
           "rsi_oversold": false,
           "mfi_oversold": false
         },
         "monthly": {
-          "rsi": 55.8,
+          "rsi": 56.0,
           "mfi": 48.8,
           "divergence": false,
           "rsi_oversold": false,
@@ -788946,10 +788946,10 @@
       "name": "Gold ETF",
       "currency": "USD",
       "date": "2026-12-03",
-      "close": 342.71,
-      "pct_chg": 2.18,
+      "close": 341.63,
+      "pct_chg": 1.85,
       "market_regime": "횡보장",
-      "depth": -0.3089,
+      "depth": -0.3111,
       "rolling_high": 495.9,
       "stage": 3,
       "percentiles": {
@@ -788965,21 +788965,21 @@
       "is_record_drawdown": false,
       "timeframes": {
         "daily": {
-          "rsi": 45.6,
-          "mfi": 29.5,
+          "rsi": 44.8,
+          "mfi": 29.6,
           "divergence": false,
           "rsi_oversold": false,
           "mfi_oversold": false
         },
         "weekly": {
-          "rsi": 38.6,
+          "rsi": 38.1,
           "mfi": 18.1,
           "divergence": false,
           "rsi_oversold": false,
           "mfi_oversold": true
         },
         "monthly": {
-          "rsi": 50.0,
+          "rsi": 49.8,
           "mfi": 51.2,
           "divergence": false,
           "rsi_oversold": false,
@@ -789181,10 +789181,10 @@
       "name": "Nvidia Corp",
       "currency": "USD",
       "date": "2026-12-03",
-      "close": 150.45,
-      "pct_chg": -0.84,
+      "close": 150.38,
+      "pct_chg": -0.88,
       "market_regime": "횡보장",
-      "depth": -0.3712,
+      "depth": -0.3714,
       "rolling_high": 239.24,
       "stage": 3,
       "percentiles": {
@@ -789200,7 +789200,7 @@
       "is_record_drawdown": false,
       "timeframes": {
         "daily": {
-          "rsi": 39.3,
+          "rsi": 39.2,
           "mfi": 38.4,
           "divergence": false,
           "rsi_oversold": false,
@@ -789228,10 +789228,10 @@
       "name": "Alphabet Inc. Class A Common Stock",
       "currency": "USD",
       "date": "2026-12-03",
-      "close": 291.49,
-      "pct_chg": -0.05,
+      "close": 291.92,
+      "pct_chg": 0.1,
       "market_regime": "횡보장",
-      "depth": -0.2751,
+      "depth": -0.274,
       "rolling_high": 402.12,
       "stage": 3,
       "percentiles": {
@@ -789247,21 +789247,21 @@
       "is_record_drawdown": false,
       "timeframes": {
         "daily": {
-          "rsi": 48.9,
+          "rsi": 49.1,
           "mfi": 38.3,
           "divergence": false,
           "rsi_oversold": false,
           "mfi_oversold": false
         },
         "weekly": {
-          "rsi": 42.0,
+          "rsi": 42.1,
           "mfi": 26.7,
           "divergence": false,
           "rsi_oversold": false,
           "mfi_oversold": false
         },
         "monthly": {
-          "rsi": 53.6,
+          "rsi": 53.7,
           "mfi": 44.5,
           "divergence": false,
           "rsi_oversold": false,
@@ -789275,10 +789275,10 @@
       "name": "Broadcom Inc. Common Stock",
       "currency": "USD",
       "date": "2026-12-03",
-      "close": 343.53,
-      "pct_chg": 0.93,
+      "close": 343.99,
+      "pct_chg": 1.07,
       "market_regime": "횡보장",
-      "depth": -0.2842,
+      "depth": -0.2833,
       "rolling_high": 479.94,
       "stage": 3,
       "percentiles": {
@@ -789294,22 +789294,69 @@
       "is_record_drawdown": false,
       "timeframes": {
         "daily": {
-          "rsi": 54.2,
+          "rsi": 54.3,
           "mfi": 46.9,
           "divergence": false,
           "rsi_oversold": false,
           "mfi_oversold": false
         },
         "weekly": {
-          "rsi": 49.0,
+          "rsi": 49.1,
           "mfi": 40.7,
           "divergence": false,
           "rsi_oversold": false,
           "mfi_oversold": false
         },
         "monthly": {
-          "rsi": 56.5,
+          "rsi": 56.6,
           "mfi": 20.1,
+          "divergence": false,
+          "rsi_oversold": false,
+          "mfi_oversold": false
+        }
+      }
+    },
+    "ASML": {
+      "category": "개별종목",
+      "symb": "ASML",
+      "name": "ASML Holding NV",
+      "currency": "USD",
+      "date": "2026-12-03",
+      "close": 1353.87,
+      "pct_chg": 3.23,
+      "market_regime": "횡보장",
+      "depth": -0.3177,
+      "rolling_high": 1984.22,
+      "stage": 3,
+      "percentiles": {
+        "count": 55,
+        "p50": -0.1032,
+        "p25": -0.14795,
+        "p10": -0.31688,
+        "recovery_days_min": 2,
+        "recovery_days_median": 23,
+        "recovery_days_max": 592
+      },
+      "episode_count": 56,
+      "is_record_drawdown": false,
+      "timeframes": {
+        "daily": {
+          "rsi": 42.8,
+          "mfi": 30.1,
+          "divergence": false,
+          "rsi_oversold": false,
+          "mfi_oversold": false
+        },
+        "weekly": {
+          "rsi": 40.0,
+          "mfi": 36.4,
+          "divergence": false,
+          "rsi_oversold": false,
+          "mfi_oversold": false
+        },
+        "monthly": {
+          "rsi": 53.2,
+          "mfi": 64.6,
           "divergence": false,
           "rsi_oversold": false,
           "mfi_oversold": false
@@ -789322,10 +789369,10 @@
       "name": "Intel Corp",
       "currency": "USD",
       "date": "2026-12-03",
-      "close": 62.9,
-      "pct_chg": 3.97,
+      "close": 62.92,
+      "pct_chg": 4.0,
       "market_regime": "횡보장",
-      "depth": -0.5537,
+      "depth": -0.5536,
       "rolling_high": 140.94,
       "stage": 3,
       "percentiles": {
@@ -789341,8 +789388,8 @@
       "is_record_drawdown": false,
       "timeframes": {
         "daily": {
-          "rsi": 47.2,
-          "mfi": 47.6,
+          "rsi": 47.3,
+          "mfi": 47.7,
           "divergence": false,
           "rsi_oversold": false,
           "mfi_oversold": false
@@ -789355,7 +789402,7 @@
           "mfi_oversold": false
         },
         "monthly": {
-          "rsi": 50.6,
+          "rsi": 50.7,
           "mfi": 59.5,
           "divergence": false,
           "rsi_oversold": false,
@@ -789369,10 +789416,10 @@
       "name": "NetFlix Inc",
       "currency": "USD",
       "date": "2026-12-03",
-      "close": 59.67,
-      "pct_chg": -0.87,
+      "close": 59.6,
+      "pct_chg": -1.0,
       "market_regime": "횡보장",
-      "depth": -0.5544,
+      "depth": -0.555,
       "rolling_high": 133.91,
       "stage": 3,
       "percentiles": {
@@ -789388,14 +789435,14 @@
       "is_record_drawdown": false,
       "timeframes": {
         "daily": {
-          "rsi": 41.1,
+          "rsi": 40.8,
           "mfi": 35.4,
           "divergence": false,
           "rsi_oversold": false,
           "mfi_oversold": false
         },
         "weekly": {
-          "rsi": 34.4,
+          "rsi": 34.3,
           "mfi": 32.3,
           "divergence": false,
           "rsi_oversold": false,
@@ -789416,10 +789463,10 @@
       "name": "UNITEDHEALTH GROUP INCORPORATED (Delaware)",
       "currency": "USD",
       "date": "2026-12-03",
-      "close": 363.75,
-      "pct_chg": 1.25,
+      "close": 363.0,
+      "pct_chg": 1.04,
       "market_regime": "횡보장",
-      "depth": -0.3898,
+      "depth": -0.391,
       "rolling_high": 596.11,
       "stage": 3,
       "percentiles": {
@@ -789435,21 +789482,21 @@
       "is_record_drawdown": false,
       "timeframes": {
         "daily": {
-          "rsi": 45.6,
-          "mfi": 47.5,
+          "rsi": 45.2,
+          "mfi": 47.8,
           "divergence": false,
           "rsi_oversold": false,
           "mfi_oversold": false
         },
         "weekly": {
-          "rsi": 45.7,
-          "mfi": 36.4,
+          "rsi": 45.5,
+          "mfi": 36.5,
           "divergence": false,
           "rsi_oversold": false,
           "mfi_oversold": false
         },
         "monthly": {
-          "rsi": 47.9,
+          "rsi": 47.8,
           "mfi": 47.4,
           "divergence": false,
           "rsi_oversold": false,
@@ -789463,10 +789510,10 @@
       "name": "Oracle Corp",
       "currency": "USD",
       "date": "2026-12-03",
-      "close": 107.95,
-      "pct_chg": 0.71,
+      "close": 108.0,
+      "pct_chg": 0.76,
       "market_regime": "횡보장",
-      "depth": -0.6662,
+      "depth": -0.6661,
       "rolling_high": 323.43,
       "stage": 3,
       "percentiles": {
@@ -789482,7 +789529,7 @@
       "is_record_drawdown": true,
       "timeframes": {
         "daily": {
-          "rsi": 42.0,
+          "rsi": 42.1,
           "mfi": 28.5,
           "divergence": false,
           "rsi_oversold": false,
@@ -789510,10 +789557,10 @@
       "name": "Salesforce",
       "currency": "USD",
       "date": "2026-12-03",
-      "close": 182.36,
-      "pct_chg": -5.2,
+      "close": 182.1,
+      "pct_chg": -5.34,
       "market_regime": "횡보장",
-      "depth": -0.4971,
+      "depth": -0.4978,
       "rolling_high": 362.58,
       "stage": 3,
       "percentiles": {
@@ -789529,8 +789576,8 @@
       "is_record_drawdown": false,
       "timeframes": {
         "daily": {
-          "rsi": 30.7,
-          "mfi": 23.9,
+          "rsi": 30.5,
+          "mfi": 23.8,
           "divergence": false,
           "rsi_oversold": false,
           "mfi_oversold": false
@@ -789543,7 +789590,7 @@
           "mfi_oversold": false
         },
         "monthly": {
-          "rsi": 43.1,
+          "rsi": 43.0,
           "mfi": 43.3,
           "divergence": false,
           "rsi_oversold": false,
@@ -789557,8 +789604,8 @@
       "name": "Adobe",
       "currency": "USD",
       "date": "2026-12-03",
-      "close": 217.79,
-      "pct_chg": -2.25,
+      "close": 217.81,
+      "pct_chg": -2.24,
       "market_regime": "횡보장",
       "depth": -0.6836,
       "rolling_high": 688.37,
@@ -789604,10 +789651,10 @@
       "name": "ServiceNow",
       "currency": "USD",
       "date": "2026-12-03",
-      "close": 87.56,
-      "pct_chg": -2.75,
+      "close": 87.79,
+      "pct_chg": -2.5,
       "market_regime": "횡보장",
-      "depth": -0.6259,
+      "depth": -0.625,
       "rolling_high": 234.08,
       "stage": 3,
       "percentiles": {
@@ -789623,21 +789670,21 @@
       "is_record_drawdown": true,
       "timeframes": {
         "daily": {
-          "rsi": 27.8,
+          "rsi": 27.9,
           "mfi": 14.3,
-          "divergence": true,
+          "divergence": false,
           "rsi_oversold": true,
           "mfi_oversold": true
         },
         "weekly": {
-          "rsi": 37.6,
+          "rsi": 37.7,
           "mfi": 38.1,
-          "divergence": true,
+          "divergence": false,
           "rsi_oversold": false,
           "mfi_oversold": false
         },
         "monthly": {
-          "rsi": 38.8,
+          "rsi": 38.9,
           "mfi": 28.4,
           "divergence": true,
           "rsi_oversold": false,
@@ -789651,10 +789698,10 @@
       "name": "T-Mobile US",
       "currency": "USD",
       "date": "2026-12-03",
-      "close": 168.71,
-      "pct_chg": -2.83,
+      "close": 168.97,
+      "pct_chg": -2.68,
       "market_regime": "횡보장",
-      "depth": -0.364,
+      "depth": -0.363,
       "rolling_high": 265.27,
       "stage": 3,
       "percentiles": {
@@ -789670,14 +789717,14 @@
       "is_record_drawdown": true,
       "timeframes": {
         "daily": {
-          "rsi": 55.4,
+          "rsi": 55.8,
           "mfi": 37.0,
           "divergence": false,
           "rsi_oversold": false,
           "mfi_oversold": false
         },
         "weekly": {
-          "rsi": 48.0,
+          "rsi": 48.2,
           "mfi": 49.9,
           "divergence": false,
           "rsi_oversold": false,
@@ -790638,10 +790685,10 @@
       "name": "iShares Bitcoin Trust ETF",
       "currency": "USD",
       "date": "2026-12-03",
-      "close": 29.49,
-      "pct_chg": -12.54,
+      "close": 30.42,
+      "pct_chg": -9.79,
       "market_regime": "하락장",
-      "depth": -0.5863,
+      "depth": -0.5733,
       "rolling_high": 71.29,
       "stage": 3,
       "percentiles": {
@@ -790657,21 +790704,21 @@
       "is_record_drawdown": false,
       "timeframes": {
         "daily": {
-          "rsi": 22.5,
-          "mfi": 18.5,
+          "rsi": 23.9,
+          "mfi": 18.4,
           "divergence": true,
           "rsi_oversold": true,
           "mfi_oversold": true
         },
         "weekly": {
-          "rsi": 29.1,
-          "mfi": 33.0,
+          "rsi": 30.0,
+          "mfi": 32.9,
           "divergence": false,
-          "rsi_oversold": true,
+          "rsi_oversold": false,
           "mfi_oversold": false
         },
         "monthly": {
-          "rsi": 48.5,
+          "rsi": 49.1,
           "mfi": 34.1,
           "divergence": false,
           "rsi_oversold": false,
@@ -790732,10 +790779,10 @@
       "name": "Technology ETF",
       "currency": "USD",
       "date": "2026-12-03",
-      "close": 167.09,
-      "pct_chg": 1.84,
+      "close": 167.33,
+      "pct_chg": 1.99,
       "market_regime": "횡보장",
-      "depth": -0.1728,
+      "depth": -0.1716,
       "rolling_high": 202.0,
       "stage": 2,
       "percentiles": {
@@ -790751,14 +790798,14 @@
       "is_record_drawdown": false,
       "timeframes": {
         "daily": {
-          "rsi": 48.6,
-          "mfi": 35.2,
+          "rsi": 48.8,
+          "mfi": 35.3,
           "divergence": false,
           "rsi_oversold": false,
           "mfi_oversold": false
         },
         "weekly": {
-          "rsi": 45.9,
+          "rsi": 46.0,
           "mfi": 53.5,
           "divergence": false,
           "rsi_oversold": false,
@@ -790779,10 +790826,10 @@
       "name": "Robotics ETF",
       "currency": "USD",
       "date": "2026-12-03",
-      "close": 70.92,
-      "pct_chg": 1.53,
+      "close": 71.68,
+      "pct_chg": 2.62,
       "market_regime": "횡보장",
-      "depth": -0.215,
+      "depth": -0.2066,
       "rolling_high": 90.34,
       "stage": 2,
       "percentiles": {
@@ -790798,21 +790845,21 @@
       "is_record_drawdown": false,
       "timeframes": {
         "daily": {
-          "rsi": 50.3,
+          "rsi": 52.1,
           "mfi": 40.5,
           "divergence": false,
           "rsi_oversold": false,
           "mfi_oversold": false
         },
         "weekly": {
-          "rsi": 43.5,
-          "mfi": 38.2,
+          "rsi": 44.6,
+          "mfi": 38.3,
           "divergence": false,
           "rsi_oversold": false,
           "mfi_oversold": false
         },
         "monthly": {
-          "rsi": 51.2,
+          "rsi": 51.9,
           "mfi": 49.0,
           "divergence": false,
           "rsi_oversold": false,
@@ -790826,10 +790873,10 @@
       "name": "AI Infra ETF",
       "currency": "USD",
       "date": "2026-12-03",
-      "close": 24.59,
-      "pct_chg": 2.46,
+      "close": 24.52,
+      "pct_chg": 2.17,
       "market_regime": "횡보장",
-      "depth": -0.2928,
+      "depth": -0.2948,
       "rolling_high": 34.77,
       "stage": 2,
       "percentiles": {
@@ -790845,21 +790892,21 @@
       "is_record_drawdown": true,
       "timeframes": {
         "daily": {
-          "rsi": 55.4,
+          "rsi": 55.1,
           "mfi": 45.8,
           "divergence": false,
           "rsi_oversold": false,
           "mfi_oversold": false
         },
         "weekly": {
-          "rsi": 44.6,
+          "rsi": 44.4,
           "mfi": 44.6,
           "divergence": false,
           "rsi_oversold": false,
           "mfi_oversold": false
         },
         "monthly": {
-          "rsi": 45.7,
+          "rsi": 45.5,
           "mfi": 39.2,
           "divergence": false,
           "rsi_oversold": false,
@@ -790873,10 +790920,10 @@
       "name": "Quantum ETF",
       "currency": "USD",
       "date": "2026-12-03",
-      "close": 133.29,
-      "pct_chg": 4.66,
+      "close": 133.84,
+      "pct_chg": 5.1,
       "market_regime": "횡보장",
-      "depth": -0.2065,
+      "depth": -0.2032,
       "rolling_high": 167.97,
       "stage": 2,
       "percentiles": {
@@ -790892,21 +790939,21 @@
       "is_record_drawdown": false,
       "timeframes": {
         "daily": {
-          "rsi": 55.6,
+          "rsi": 56.0,
           "mfi": 43.8,
           "divergence": false,
           "rsi_oversold": false,
           "mfi_oversold": false
         },
         "weekly": {
-          "rsi": 48.1,
+          "rsi": 48.4,
           "mfi": 37.0,
           "divergence": false,
           "rsi_oversold": false,
           "mfi_oversold": false
         },
         "monthly": {
-          "rsi": 58.7,
+          "rsi": 58.9,
           "mfi": 62.1,
           "divergence": false,
           "rsi_oversold": false,
@@ -790967,10 +791014,10 @@
       "name": "Aerospace & Defense ETF",
       "currency": "USD",
       "date": "2026-12-03",
-      "close": 73.74,
-      "pct_chg": 1.42,
+      "close": 73.4,
+      "pct_chg": 0.95,
       "market_regime": "횡보장",
-      "depth": -0.1253,
+      "depth": -0.1294,
       "rolling_high": 84.31,
       "stage": 2,
       "percentiles": {
@@ -790986,21 +791033,21 @@
       "is_record_drawdown": false,
       "timeframes": {
         "daily": {
-          "rsi": 62.4,
-          "mfi": 42.2,
+          "rsi": 61.5,
+          "mfi": 39.3,
           "divergence": false,
           "rsi_oversold": false,
           "mfi_oversold": false
         },
         "weekly": {
-          "rsi": 51.4,
+          "rsi": 50.9,
           "mfi": 40.8,
           "divergence": false,
           "rsi_oversold": false,
           "mfi_oversold": false
         },
         "monthly": {
-          "rsi": 59.6,
+          "rsi": 59.3,
           "mfi": 55.9,
           "divergence": false,
           "rsi_oversold": false,
@@ -791061,10 +791108,10 @@
       "name": "Gold Miners ETF",
       "currency": "USD",
       "date": "2026-12-03",
-      "close": 81.02,
-      "pct_chg": 1.81,
+      "close": 80.95,
+      "pct_chg": 1.72,
       "market_regime": "횡보장",
-      "depth": -0.3006,
+      "depth": -0.3012,
       "rolling_high": 115.84,
       "stage": 2,
       "percentiles": {
@@ -791080,7 +791127,7 @@
       "is_record_drawdown": false,
       "timeframes": {
         "daily": {
-          "rsi": 52.2,
+          "rsi": 52.1,
           "mfi": 46.2,
           "divergence": false,
           "rsi_oversold": false,
@@ -791155,10 +791202,10 @@
       "name": "Oil & Gas Exploration ETF",
       "currency": "USD",
       "date": "2026-12-03",
-      "close": 172.1,
-      "pct_chg": -2.11,
+      "close": 172.94,
+      "pct_chg": -1.63,
       "market_regime": "횡보장",
-      "depth": -0.3549,
+      "depth": -0.3517,
       "rolling_high": 266.77,
       "stage": 2,
       "percentiles": {
@@ -791174,21 +791221,21 @@
       "is_record_drawdown": false,
       "timeframes": {
         "daily": {
-          "rsi": 42.0,
+          "rsi": 43.0,
           "mfi": 42.9,
           "divergence": false,
           "rsi_oversold": false,
           "mfi_oversold": false
         },
         "weekly": {
-          "rsi": 47.3,
+          "rsi": 47.7,
           "mfi": 42.6,
           "divergence": false,
           "rsi_oversold": false,
           "mfi_oversold": false
         },
         "monthly": {
-          "rsi": 56.1,
+          "rsi": 56.3,
           "mfi": 63.5,
           "divergence": false,
           "rsi_oversold": false,
@@ -791202,10 +791249,10 @@
       "name": "China ETF",
       "currency": "USD",
       "date": "2026-12-03",
-      "close": 47.07,
-      "pct_chg": -1.28,
+      "close": 47.01,
+      "pct_chg": -1.41,
       "market_regime": "횡보장",
-      "depth": -0.4564,
+      "depth": -0.4571,
       "rolling_high": 86.59,
       "stage": 2,
       "percentiles": {
@@ -791221,21 +791268,21 @@
       "is_record_drawdown": true,
       "timeframes": {
         "daily": {
-          "rsi": 38.0,
+          "rsi": 37.7,
           "mfi": 30.3,
           "divergence": false,
           "rsi_oversold": false,
           "mfi_oversold": false
         },
         "weekly": {
-          "rsi": 37.0,
+          "rsi": 36.8,
           "mfi": 31.0,
           "divergence": false,
           "rsi_oversold": false,
           "mfi_oversold": false
         },
         "monthly": {
-          "rsi": 41.5,
+          "rsi": 41.4,
           "mfi": 29.6,
           "divergence": false,
           "rsi_oversold": false,
@@ -791390,10 +791437,10 @@
       "name": "Microsoft Corp",
       "currency": "USD",
       "date": "2026-12-03",
-      "close": 466.6,
-      "pct_chg": -2.09,
+      "close": 467.24,
+      "pct_chg": -1.95,
       "market_regime": "횡보장",
-      "depth": -0.1605,
+      "depth": -0.1593,
       "rolling_high": 555.8,
       "stage": 2,
       "percentiles": {
@@ -791409,21 +791456,21 @@
       "is_record_drawdown": false,
       "timeframes": {
         "daily": {
-          "rsi": 31.8,
+          "rsi": 31.9,
           "mfi": 24.6,
           "divergence": false,
           "rsi_oversold": false,
           "mfi_oversold": false
         },
         "weekly": {
-          "rsi": 46.3,
+          "rsi": 46.5,
           "mfi": 55.2,
           "divergence": false,
           "rsi_oversold": false,
           "mfi_oversold": false
         },
         "monthly": {
-          "rsi": 52.9,
+          "rsi": 53.0,
           "mfi": 44.8,
           "divergence": false,
           "rsi_oversold": false,
@@ -791437,10 +791484,10 @@
       "name": "Meta Platforms, Inc. Class A Common Stock",
       "currency": "USD",
       "date": "2026-12-03",
-      "close": 627.19,
-      "pct_chg": -2.96,
+      "close": 627.95,
+      "pct_chg": -2.84,
       "market_regime": "횡보장",
-      "depth": -0.2034,
+      "depth": -0.2024,
       "rolling_high": 787.33,
       "stage": 2,
       "percentiles": {
@@ -791456,8 +791503,8 @@
       "is_record_drawdown": false,
       "timeframes": {
         "daily": {
-          "rsi": 49.2,
-          "mfi": 54.5,
+          "rsi": 49.3,
+          "mfi": 54.4,
           "divergence": false,
           "rsi_oversold": false,
           "mfi_oversold": false
@@ -791470,7 +791517,7 @@
           "mfi_oversold": false
         },
         "monthly": {
-          "rsi": 52.4,
+          "rsi": 52.5,
           "mfi": 48.5,
           "divergence": false,
           "rsi_oversold": false,
@@ -791484,10 +791531,10 @@
       "name": "Micron Technology, Inc.",
       "currency": "USD",
       "date": "2026-12-03",
-      "close": 762.78,
-      "pct_chg": 6.01,
+      "close": 771.1,
+      "pct_chg": 7.17,
       "market_regime": "횡보장",
-      "depth": -0.3713,
+      "depth": -0.3644,
       "rolling_high": 1213.18,
       "stage": 2,
       "percentiles": {
@@ -791503,21 +791550,21 @@
       "is_record_drawdown": false,
       "timeframes": {
         "daily": {
-          "rsi": 50.9,
+          "rsi": 51.6,
           "mfi": 55.4,
           "divergence": false,
           "rsi_oversold": false,
           "mfi_oversold": false
         },
         "weekly": {
-          "rsi": 47.5,
-          "mfi": 40.2,
+          "rsi": 47.9,
+          "mfi": 40.3,
           "divergence": false,
           "rsi_oversold": false,
           "mfi_oversold": false
         },
         "monthly": {
-          "rsi": 58.9,
+          "rsi": 59.1,
           "mfi": 66.0,
           "divergence": false,
           "rsi_oversold": false,
@@ -791531,10 +791578,10 @@
       "name": "Advanced Micro Devices",
       "currency": "USD",
       "date": "2026-12-03",
-      "close": 490.6,
-      "pct_chg": 7.18,
+      "close": 491.37,
+      "pct_chg": 7.34,
       "market_regime": "횡보장",
-      "depth": -0.2446,
+      "depth": -0.2434,
       "rolling_high": 649.42,
       "stage": 2,
       "percentiles": {
@@ -791550,7 +791597,7 @@
       "is_record_drawdown": false,
       "timeframes": {
         "daily": {
-          "rsi": 50.7,
+          "rsi": 50.9,
           "mfi": 36.6,
           "divergence": false,
           "rsi_oversold": false,
@@ -791566,53 +791613,6 @@
         "monthly": {
           "rsi": 61.5,
           "mfi": 43.3,
-          "divergence": false,
-          "rsi_oversold": false,
-          "mfi_oversold": false
-        }
-      }
-    },
-    "ASML": {
-      "category": "개별종목",
-      "symb": "ASML",
-      "name": "ASML Holding NV",
-      "currency": "USD",
-      "date": "2026-12-03",
-      "close": 1364.91,
-      "pct_chg": 4.08,
-      "market_regime": "횡보장",
-      "depth": -0.3121,
-      "rolling_high": 1984.22,
-      "stage": 2,
-      "percentiles": {
-        "count": 55,
-        "p50": -0.1032,
-        "p25": -0.14795,
-        "p10": -0.31688,
-        "recovery_days_min": 2,
-        "recovery_days_median": 23,
-        "recovery_days_max": 592
-      },
-      "episode_count": 56,
-      "is_record_drawdown": false,
-      "timeframes": {
-        "daily": {
-          "rsi": 43.8,
-          "mfi": 30.1,
-          "divergence": false,
-          "rsi_oversold": false,
-          "mfi_oversold": false
-        },
-        "weekly": {
-          "rsi": 40.6,
-          "mfi": 36.4,
-          "divergence": false,
-          "rsi_oversold": false,
-          "mfi_oversold": false
-        },
-        "monthly": {
-          "rsi": 53.5,
-          "mfi": 64.6,
           "divergence": false,
           "rsi_oversold": false,
           "mfi_oversold": false
@@ -791672,10 +791672,10 @@
       "name": "McDonald's",
       "currency": "USD",
       "date": "2026-12-03",
-      "close": 281.0,
-      "pct_chg": 0.86,
+      "close": 280.01,
+      "pct_chg": 0.51,
       "market_regime": "횡보장",
-      "depth": -0.1599,
+      "depth": -0.1629,
       "rolling_high": 334.5,
       "stage": 2,
       "percentiles": {
@@ -791691,22 +791691,22 @@
       "is_record_drawdown": false,
       "timeframes": {
         "daily": {
-          "rsi": 63.2,
-          "mfi": 52.4,
+          "rsi": 62.3,
+          "mfi": 52.7,
           "divergence": false,
           "rsi_oversold": false,
           "mfi_oversold": false
         },
         "weekly": {
-          "rsi": 59.6,
-          "mfi": 50.8,
+          "rsi": 59.0,
+          "mfi": 50.7,
           "divergence": false,
           "rsi_oversold": false,
           "mfi_oversold": false
         },
         "monthly": {
-          "rsi": 51.2,
-          "mfi": 45.6,
+          "rsi": 51.0,
+          "mfi": 45.7,
           "divergence": false,
           "rsi_oversold": false,
           "mfi_oversold": false
@@ -791719,10 +791719,10 @@
       "name": "PepsiCo",
       "currency": "USD",
       "date": "2026-12-03",
-      "close": 139.55,
-      "pct_chg": -1.29,
+      "close": 139.6,
+      "pct_chg": -1.25,
       "market_regime": "횡보장",
-      "depth": -0.1959,
+      "depth": -0.1956,
       "rolling_high": 173.55,
       "stage": 2,
       "percentiles": {
@@ -791738,14 +791738,14 @@
       "is_record_drawdown": false,
       "timeframes": {
         "daily": {
-          "rsi": 48.3,
-          "mfi": 50.5,
+          "rsi": 48.4,
+          "mfi": 50.4,
           "divergence": false,
           "rsi_oversold": false,
           "mfi_oversold": false
         },
         "weekly": {
-          "rsi": 50.6,
+          "rsi": 50.7,
           "mfi": 43.3,
           "divergence": false,
           "rsi_oversold": false,
@@ -791766,10 +791766,10 @@
       "name": "Goldman Sachs",
       "currency": "USD",
       "date": "2026-12-03",
-      "close": 842.0,
-      "pct_chg": -0.58,
+      "close": 843.56,
+      "pct_chg": -0.4,
       "market_regime": "횡보장",
-      "depth": -0.2656,
+      "depth": -0.2642,
       "rolling_high": 1146.45,
       "stage": 2,
       "percentiles": {
@@ -791785,21 +791785,21 @@
       "is_record_drawdown": false,
       "timeframes": {
         "daily": {
-          "rsi": 46.0,
+          "rsi": 46.3,
           "mfi": 34.2,
           "divergence": false,
           "rsi_oversold": false,
           "mfi_oversold": false
         },
         "weekly": {
-          "rsi": 40.9,
+          "rsi": 41.1,
           "mfi": 31.1,
           "divergence": false,
           "rsi_oversold": false,
           "mfi_oversold": false
         },
         "monthly": {
-          "rsi": 56.3,
+          "rsi": 56.4,
           "mfi": 53.5,
           "divergence": false,
           "rsi_oversold": false,
@@ -791813,10 +791813,10 @@
       "name": "Morgan Stanley",
       "currency": "USD",
       "date": "2026-12-03",
-      "close": 173.73,
-      "pct_chg": -0.61,
+      "close": 174.03,
+      "pct_chg": -0.43,
       "market_regime": "횡보장",
-      "depth": -0.231,
+      "depth": -0.2297,
       "rolling_high": 225.92,
       "stage": 2,
       "percentiles": {
@@ -791832,21 +791832,21 @@
       "is_record_drawdown": false,
       "timeframes": {
         "daily": {
-          "rsi": 43.2,
+          "rsi": 43.5,
           "mfi": 39.1,
           "divergence": false,
           "rsi_oversold": false,
           "mfi_oversold": false
         },
         "weekly": {
-          "rsi": 40.1,
-          "mfi": 33.5,
+          "rsi": 40.3,
+          "mfi": 33.6,
           "divergence": false,
           "rsi_oversold": false,
           "mfi_oversold": false
         },
         "monthly": {
-          "rsi": 56.2,
+          "rsi": 56.3,
           "mfi": 52.8,
           "divergence": false,
           "rsi_oversold": false,
@@ -791860,10 +791860,10 @@
       "name": "Qualcomm",
       "currency": "USD",
       "date": "2026-12-03",
-      "close": 168.54,
-      "pct_chg": 1.73,
+      "close": 169.0,
+      "pct_chg": 2.0,
       "market_regime": "횡보장",
-      "depth": -0.3224,
+      "depth": -0.3206,
       "rolling_high": 248.74,
       "stage": 2,
       "percentiles": {
@@ -791879,21 +791879,21 @@
       "is_record_drawdown": false,
       "timeframes": {
         "daily": {
-          "rsi": 49.8,
-          "mfi": 42.0,
+          "rsi": 50.1,
+          "mfi": 42.1,
           "divergence": false,
           "rsi_oversold": false,
           "mfi_oversold": false
         },
         "weekly": {
-          "rsi": 49.0,
+          "rsi": 49.2,
           "mfi": 57.0,
           "divergence": false,
           "rsi_oversold": false,
           "mfi_oversold": false
         },
         "monthly": {
-          "rsi": 51.3,
+          "rsi": 51.4,
           "mfi": 40.3,
           "divergence": false,
           "rsi_oversold": false,
@@ -791907,10 +791907,10 @@
       "name": "Prologis",
       "currency": "USD",
       "date": "2026-12-03",
-      "close": 127.94,
-      "pct_chg": -0.04,
+      "close": 128.88,
+      "pct_chg": 0.7,
       "market_regime": "횡보장",
-      "depth": -0.1509,
+      "depth": -0.1447,
       "rolling_high": 150.68,
       "stage": 2,
       "percentiles": {
@@ -791926,21 +791926,21 @@
       "is_record_drawdown": false,
       "timeframes": {
         "daily": {
-          "rsi": 51.4,
-          "mfi": 53.3,
+          "rsi": 54.3,
+          "mfi": 55.6,
           "divergence": false,
           "rsi_oversold": false,
           "mfi_oversold": false
         },
         "weekly": {
-          "rsi": 44.1,
+          "rsi": 45.5,
           "mfi": 42.9,
           "divergence": false,
           "rsi_oversold": false,
           "mfi_oversold": false
         },
         "monthly": {
-          "rsi": 52.7,
+          "rsi": 53.2,
           "mfi": 51.1,
           "divergence": false,
           "rsi_oversold": false,
@@ -792377,10 +792377,10 @@
       "name": "Nasdaq 100 ETF",
       "currency": "USD",
       "date": "2026-12-03",
-      "close": 671.82,
-      "pct_chg": 0.83,
+      "close": 672.64,
+      "pct_chg": 0.96,
       "market_regime": "횡보장",
-      "depth": -0.1156,
+      "depth": -0.1146,
       "rolling_high": 759.66,
       "stage": 1,
       "percentiles": {
@@ -792396,22 +792396,22 @@
       "is_record_drawdown": false,
       "timeframes": {
         "daily": {
-          "rsi": 50.3,
-          "mfi": 35.9,
+          "rsi": 50.5,
+          "mfi": 36.0,
           "divergence": false,
           "rsi_oversold": false,
           "mfi_oversold": false
         },
         "weekly": {
-          "rsi": 47.4,
+          "rsi": 47.5,
           "mfi": 44.5,
           "divergence": false,
           "rsi_oversold": false,
           "mfi_oversold": false
         },
         "monthly": {
-          "rsi": 59.3,
-          "mfi": 48.9,
+          "rsi": 59.4,
+          "mfi": 49.0,
           "divergence": false,
           "rsi_oversold": false,
           "mfi_oversold": false
@@ -792424,10 +792424,10 @@
       "name": "Robotics&AI ETF",
       "currency": "USD",
       "date": "2026-12-03",
-      "close": 31.44,
-      "pct_chg": 0.87,
+      "close": 31.39,
+      "pct_chg": 0.71,
       "market_regime": "횡보장",
-      "depth": -0.2444,
+      "depth": -0.2456,
       "rolling_high": 41.61,
       "stage": 1,
       "percentiles": {
@@ -792443,21 +792443,21 @@
       "is_record_drawdown": false,
       "timeframes": {
         "daily": {
-          "rsi": 51.7,
-          "mfi": 52.3,
+          "rsi": 51.4,
+          "mfi": 52.7,
           "divergence": false,
           "rsi_oversold": false,
           "mfi_oversold": false
         },
         "weekly": {
-          "rsi": 42.3,
-          "mfi": 30.3,
+          "rsi": 42.1,
+          "mfi": 30.5,
           "divergence": false,
           "rsi_oversold": false,
           "mfi_oversold": false
         },
         "monthly": {
-          "rsi": 45.2,
+          "rsi": 45.1,
           "mfi": 45.9,
           "divergence": false,
           "rsi_oversold": false,
@@ -792471,10 +792471,10 @@
       "name": "Retail ETF",
       "currency": "USD",
       "date": "2026-12-03",
-      "close": 87.09,
-      "pct_chg": -1.06,
+      "close": 86.66,
+      "pct_chg": -1.54,
       "market_regime": "횡보장",
-      "depth": -0.0959,
+      "depth": -0.1004,
       "rolling_high": 96.33,
       "stage": 1,
       "percentiles": {
@@ -792490,21 +792490,21 @@
       "is_record_drawdown": false,
       "timeframes": {
         "daily": {
-          "rsi": 44.8,
+          "rsi": 43.7,
           "mfi": 30.9,
           "divergence": false,
           "rsi_oversold": false,
           "mfi_oversold": false
         },
         "weekly": {
-          "rsi": 50.7,
+          "rsi": 49.9,
           "mfi": 55.4,
           "divergence": false,
           "rsi_oversold": false,
           "mfi_oversold": false
         },
         "monthly": {
-          "rsi": 56.2,
+          "rsi": 55.6,
           "mfi": 52.1,
           "divergence": false,
           "rsi_oversold": false,
@@ -792565,10 +792565,10 @@
       "name": "JPMorgan Chase & Co.",
       "currency": "USD",
       "date": "2026-12-03",
-      "close": 320.91,
-      "pct_chg": -1.29,
+      "close": 321.3,
+      "pct_chg": -1.17,
       "market_regime": "횡보장",
-      "depth": -0.1168,
+      "depth": -0.1158,
       "rolling_high": 363.37,
       "stage": 1,
       "percentiles": {
@@ -792584,21 +792584,21 @@
       "is_record_drawdown": false,
       "timeframes": {
         "daily": {
-          "rsi": 42.2,
-          "mfi": 38.6,
+          "rsi": 42.5,
+          "mfi": 38.5,
           "divergence": false,
           "rsi_oversold": false,
           "mfi_oversold": false
         },
         "weekly": {
-          "rsi": 45.5,
-          "mfi": 40.5,
+          "rsi": 45.6,
+          "mfi": 40.6,
           "divergence": false,
           "rsi_oversold": false,
           "mfi_oversold": false
         },
         "monthly": {
-          "rsi": 60.3,
+          "rsi": 60.4,
           "mfi": 45.1,
           "divergence": false,
           "rsi_oversold": false,
@@ -792612,10 +792612,10 @@
       "name": "ExxonMobil Holdings Corporation",
       "currency": "USD",
       "date": "2026-12-03",
-      "close": 161.25,
-      "pct_chg": -1.11,
+      "close": 161.7,
+      "pct_chg": -0.83,
       "market_regime": "횡보장",
-      "depth": -0.1389,
+      "depth": -0.1364,
       "rolling_high": 187.25,
       "stage": 1,
       "percentiles": {
@@ -792631,21 +792631,21 @@
       "is_record_drawdown": false,
       "timeframes": {
         "daily": {
-          "rsi": 43.2,
-          "mfi": 51.2,
+          "rsi": 44.0,
+          "mfi": 50.9,
           "divergence": false,
           "rsi_oversold": false,
           "mfi_oversold": false
         },
         "weekly": {
-          "rsi": 51.0,
+          "rsi": 51.2,
           "mfi": 62.3,
           "divergence": false,
           "rsi_oversold": false,
           "mfi_oversold": false
         },
         "monthly": {
-          "rsi": 60.6,
+          "rsi": 60.8,
           "mfi": 67.1,
           "divergence": false,
           "rsi_oversold": false,
@@ -792659,10 +792659,10 @@
       "name": "Cisco Systems, Inc. Common Stock (DE)",
       "currency": "USD",
       "date": "2026-12-03",
-      "close": 109.06,
-      "pct_chg": 7.51,
+      "close": 109.49,
+      "pct_chg": 7.94,
       "market_regime": "횡보장",
-      "depth": -0.1547,
+      "depth": -0.1513,
       "rolling_high": 129.02,
       "stage": 1,
       "percentiles": {
@@ -792678,21 +792678,21 @@
       "is_record_drawdown": false,
       "timeframes": {
         "daily": {
-          "rsi": 62.1,
-          "mfi": 57.6,
+          "rsi": 62.5,
+          "mfi": 57.7,
           "divergence": false,
           "rsi_oversold": false,
           "mfi_oversold": false
         },
         "weekly": {
-          "rsi": 54.1,
+          "rsi": 54.4,
           "mfi": 46.3,
           "divergence": false,
           "rsi_oversold": false,
           "mfi_oversold": false
         },
         "monthly": {
-          "rsi": 69.0,
+          "rsi": 69.2,
           "mfi": 54.9,
           "divergence": false,
           "rsi_oversold": false,
@@ -792706,10 +792706,10 @@
       "name": "Palantir Technologies Inc. Class A Common Stock",
       "currency": "USD",
       "date": "2026-12-03",
-      "close": 181.9,
-      "pct_chg": -1.05,
+      "close": 182.38,
+      "pct_chg": -0.79,
       "market_regime": "횡보장",
-      "depth": -0.1299,
+      "depth": -0.1276,
       "rolling_high": 209.05,
       "stage": 1,
       "percentiles": {
@@ -792725,69 +792725,22 @@
       "is_record_drawdown": false,
       "timeframes": {
         "daily": {
-          "rsi": 57.0,
-          "mfi": 56.3,
+          "rsi": 57.4,
+          "mfi": 60.6,
           "divergence": false,
           "rsi_oversold": false,
           "mfi_oversold": false
         },
         "weekly": {
-          "rsi": 54.3,
+          "rsi": 54.4,
           "mfi": 53.5,
           "divergence": false,
           "rsi_oversold": false,
           "mfi_oversold": false
         },
         "monthly": {
-          "rsi": 62.0,
+          "rsi": 62.1,
           "mfi": 45.4,
-          "divergence": false,
-          "rsi_oversold": false,
-          "mfi_oversold": false
-        }
-      }
-    },
-    "MRK": {
-      "category": "개별종목",
-      "symb": "MRK",
-      "name": "Merck & Co., Inc.",
-      "currency": "USD",
-      "date": "2026-12-03",
-      "close": 142.75,
-      "pct_chg": 0.02,
-      "market_regime": "횡보장",
-      "depth": -0.0822,
-      "rolling_high": 155.53,
-      "stage": 1,
-      "percentiles": {
-        "count": 32,
-        "p50": -0.0814,
-        "p25": -0.120575,
-        "p10": -0.21043,
-        "recovery_days_min": 7,
-        "recovery_days_median": 49,
-        "recovery_days_max": 1349
-      },
-      "episode_count": 33,
-      "is_record_drawdown": false,
-      "timeframes": {
-        "daily": {
-          "rsi": 50.3,
-          "mfi": 68.9,
-          "divergence": false,
-          "rsi_oversold": false,
-          "mfi_oversold": false
-        },
-        "weekly": {
-          "rsi": 55.3,
-          "mfi": 54.8,
-          "divergence": false,
-          "rsi_oversold": false,
-          "mfi_oversold": false
-        },
-        "monthly": {
-          "rsi": 67.9,
-          "mfi": 79.1,
           "divergence": false,
           "rsi_oversold": false,
           "mfi_oversold": false
@@ -792800,10 +792753,10 @@
       "name": "Home Depot, Inc.",
       "currency": "USD",
       "date": "2026-12-03",
-      "close": 355.0,
-      "pct_chg": 0.28,
+      "close": 354.87,
+      "pct_chg": 0.25,
       "market_regime": "횡보장",
-      "depth": -0.1382,
+      "depth": -0.1385,
       "rolling_high": 411.93,
       "stage": 1,
       "percentiles": {
@@ -792819,14 +792772,14 @@
       "is_record_drawdown": false,
       "timeframes": {
         "daily": {
-          "rsi": 63.3,
+          "rsi": 63.2,
           "mfi": 58.3,
           "divergence": false,
           "rsi_oversold": false,
           "mfi_oversold": false
         },
         "weekly": {
-          "rsi": 59.7,
+          "rsi": 59.6,
           "mfi": 56.7,
           "divergence": false,
           "rsi_oversold": false,
@@ -792847,10 +792800,10 @@
       "name": "Wells Fargo",
       "currency": "USD",
       "date": "2026-12-03",
-      "close": 80.5,
-      "pct_chg": -1.66,
+      "close": 81.06,
+      "pct_chg": -0.98,
       "market_regime": "횡보장",
-      "depth": -0.1461,
+      "depth": -0.1401,
       "rolling_high": 94.27,
       "stage": 1,
       "percentiles": {
@@ -792866,21 +792819,21 @@
       "is_record_drawdown": false,
       "timeframes": {
         "daily": {
-          "rsi": 42.6,
+          "rsi": 44.5,
           "mfi": 43.8,
           "divergence": false,
           "rsi_oversold": false,
           "mfi_oversold": false
         },
         "weekly": {
-          "rsi": 46.1,
+          "rsi": 46.8,
           "mfi": 53.9,
           "divergence": false,
           "rsi_oversold": false,
           "mfi_oversold": false
         },
         "monthly": {
-          "rsi": 55.4,
+          "rsi": 56.0,
           "mfi": 59.5,
           "divergence": false,
           "rsi_oversold": false,
@@ -792894,10 +792847,10 @@
       "name": "GE Aerospace",
       "currency": "USD",
       "date": "2026-12-03",
-      "close": 339.54,
-      "pct_chg": 0.41,
+      "close": 339.6,
+      "pct_chg": 0.43,
       "market_regime": "횡보장",
-      "depth": -0.108,
+      "depth": -0.1078,
       "rolling_high": 380.64,
       "stage": 1,
       "percentiles": {
@@ -792914,13 +792867,13 @@
       "timeframes": {
         "daily": {
           "rsi": 60.8,
-          "mfi": 43.0,
+          "mfi": 43.1,
           "divergence": false,
           "rsi_oversold": false,
           "mfi_oversold": false
         },
         "weekly": {
-          "rsi": 54.6,
+          "rsi": 54.7,
           "mfi": 47.7,
           "divergence": false,
           "rsi_oversold": false,
@@ -792941,10 +792894,10 @@
       "name": "RTX Corp",
       "currency": "USD",
       "date": "2026-12-03",
-      "close": 205.49,
-      "pct_chg": 0.85,
+      "close": 204.5,
+      "pct_chg": 0.36,
       "market_regime": "횡보장",
-      "depth": -0.0887,
+      "depth": -0.0931,
       "rolling_high": 225.49,
       "stage": 1,
       "percentiles": {
@@ -792960,21 +792913,21 @@
       "is_record_drawdown": false,
       "timeframes": {
         "daily": {
-          "rsi": 63.8,
+          "rsi": 62.7,
           "mfi": 52.4,
           "divergence": false,
           "rsi_oversold": false,
           "mfi_oversold": false
         },
         "weekly": {
-          "rsi": 56.6,
+          "rsi": 56.1,
           "mfi": 46.4,
           "divergence": false,
           "rsi_oversold": false,
           "mfi_oversold": false
         },
         "monthly": {
-          "rsi": 65.5,
+          "rsi": 65.2,
           "mfi": 69.7,
           "divergence": false,
           "rsi_oversold": false,
@@ -792988,10 +792941,10 @@
       "name": "Texas Instruments",
       "currency": "USD",
       "date": "2026-12-03",
-      "close": 295.36,
-      "pct_chg": 3.69,
+      "close": 296.5,
+      "pct_chg": 4.09,
       "market_regime": "횡보장",
-      "depth": -0.1022,
+      "depth": -0.0987,
       "rolling_high": 328.98,
       "stage": 1,
       "percentiles": {
@@ -793007,21 +792960,21 @@
       "is_record_drawdown": false,
       "timeframes": {
         "daily": {
-          "rsi": 52.8,
+          "rsi": 53.1,
           "mfi": 41.1,
           "divergence": false,
           "rsi_oversold": false,
           "mfi_oversold": false
         },
         "weekly": {
-          "rsi": 55.4,
+          "rsi": 55.6,
           "mfi": 47.2,
           "divergence": false,
           "rsi_oversold": false,
           "mfi_oversold": false
         },
         "monthly": {
-          "rsi": 63.7,
+          "rsi": 63.8,
           "mfi": 50.8,
           "divergence": false,
           "rsi_oversold": false,
@@ -793035,10 +792988,10 @@
       "name": "NextEra Energy",
       "currency": "USD",
       "date": "2026-12-03",
-      "close": 87.44,
-      "pct_chg": -0.03,
+      "close": 87.42,
+      "pct_chg": -0.05,
       "market_regime": "횡보장",
-      "depth": -0.0933,
+      "depth": -0.0935,
       "rolling_high": 96.44,
       "stage": 1,
       "percentiles": {
@@ -793054,21 +793007,21 @@
       "is_record_drawdown": false,
       "timeframes": {
         "daily": {
-          "rsi": 68.4,
+          "rsi": 68.3,
           "mfi": 63.0,
           "divergence": false,
           "rsi_oversold": false,
           "mfi_oversold": false
         },
         "weekly": {
-          "rsi": 58.0,
+          "rsi": 57.9,
           "mfi": 61.8,
           "divergence": false,
           "rsi_oversold": false,
           "mfi_oversold": false
         },
         "monthly": {
-          "rsi": 57.8,
+          "rsi": 57.7,
           "mfi": 60.6,
           "divergence": false,
           "rsi_oversold": false,
@@ -793082,10 +793035,10 @@
       "name": "Freeport-McMoRan",
       "currency": "USD",
       "date": "2026-12-03",
-      "close": 53.82,
-      "pct_chg": 1.38,
+      "close": 53.58,
+      "pct_chg": 0.92,
       "market_regime": "횡보장",
-      "depth": -0.325,
+      "depth": -0.328,
       "rolling_high": 79.74,
       "stage": 1,
       "percentiles": {
@@ -793101,21 +793054,21 @@
       "is_record_drawdown": false,
       "timeframes": {
         "daily": {
-          "rsi": 44.4,
+          "rsi": 43.9,
           "mfi": 40.4,
           "divergence": false,
           "rsi_oversold": false,
           "mfi_oversold": false
         },
         "weekly": {
-          "rsi": 40.7,
+          "rsi": 40.4,
           "mfi": 18.2,
           "divergence": false,
           "rsi_oversold": false,
           "mfi_oversold": true
         },
         "monthly": {
-          "rsi": 50.5,
+          "rsi": 50.4,
           "mfi": 61.9,
           "divergence": false,
           "rsi_oversold": false,
@@ -793411,8 +793364,8 @@
       "name": "S&P 500 ETF",
       "currency": "USD",
       "date": "2026-12-03",
-      "close": 739.2,
-      "pct_chg": 0.05,
+      "close": 739.19,
+      "pct_chg": 0.04,
       "market_regime": "횡보장",
       "depth": -0.0512,
       "rolling_high": 779.09,
@@ -793431,7 +793384,7 @@
       "timeframes": {
         "daily": {
           "rsi": 49.7,
-          "mfi": 30.4,
+          "mfi": 30.3,
           "divergence": false,
           "rsi_oversold": false,
           "mfi_oversold": false
@@ -793458,10 +793411,10 @@
       "name": "Dow Jones ETF",
       "currency": "USD",
       "date": "2026-12-03",
-      "close": 511.73,
-      "pct_chg": -0.17,
+      "close": 511.67,
+      "pct_chg": -0.18,
       "market_regime": "횡보장",
-      "depth": -0.0541,
+      "depth": -0.0542,
       "rolling_high": 540.99,
       "stage": 0,
       "percentiles": {
@@ -793484,7 +793437,7 @@
           "mfi_oversold": false
         },
         "weekly": {
-          "rsi": 50.5,
+          "rsi": 50.4,
           "mfi": 36.8,
           "divergence": false,
           "rsi_oversold": false,
@@ -793505,10 +793458,10 @@
       "name": "Russell 2000 ETF",
       "currency": "USD",
       "date": "2026-12-03",
-      "close": 276.71,
-      "pct_chg": -0.09,
+      "close": 276.83,
+      "pct_chg": -0.05,
       "market_regime": "횡보장",
-      "depth": -0.0907,
+      "depth": -0.0903,
       "rolling_high": 304.29,
       "stage": 0,
       "percentiles": {
@@ -793524,14 +793477,14 @@
       "is_record_drawdown": false,
       "timeframes": {
         "daily": {
-          "rsi": 53.2,
+          "rsi": 53.3,
           "mfi": 53.5,
           "divergence": false,
           "rsi_oversold": false,
           "mfi_oversold": false
         },
         "weekly": {
-          "rsi": 48.9,
+          "rsi": 49.0,
           "mfi": 29.6,
           "divergence": false,
           "rsi_oversold": false,
@@ -793599,10 +793552,10 @@
       "name": "Energy ETF",
       "currency": "USD",
       "date": "2026-12-03",
-      "close": 62.83,
-      "pct_chg": -1.27,
+      "close": 62.96,
+      "pct_chg": -1.07,
       "market_regime": "횡보장",
-      "depth": -0.1027,
+      "depth": -0.1008,
       "rolling_high": 70.02,
       "stage": 0,
       "percentiles": {
@@ -793618,21 +793571,21 @@
       "is_record_drawdown": false,
       "timeframes": {
         "daily": {
-          "rsi": 48.4,
+          "rsi": 49.0,
           "mfi": 42.5,
           "divergence": false,
           "rsi_oversold": false,
           "mfi_oversold": false
         },
         "weekly": {
-          "rsi": 52.5,
+          "rsi": 52.7,
           "mfi": 45.1,
           "divergence": false,
           "rsi_oversold": false,
           "mfi_oversold": false
         },
         "monthly": {
-          "rsi": 62.4,
+          "rsi": 62.5,
           "mfi": 67.2,
           "divergence": false,
           "rsi_oversold": false,
@@ -793646,10 +793599,10 @@
       "name": "Health Care ETF",
       "currency": "USD",
       "date": "2026-12-03",
-      "close": 182.52,
-      "pct_chg": -0.72,
+      "close": 182.68,
+      "pct_chg": -0.63,
       "market_regime": "횡보장",
-      "depth": -0.0376,
+      "depth": -0.0368,
       "rolling_high": 189.66,
       "stage": 0,
       "percentiles": {
@@ -793665,21 +793618,21 @@
       "is_record_drawdown": false,
       "timeframes": {
         "daily": {
-          "rsi": 50.7,
+          "rsi": 51.0,
           "mfi": 40.0,
           "divergence": false,
           "rsi_oversold": false,
           "mfi_oversold": false
         },
         "weekly": {
-          "rsi": 61.6,
+          "rsi": 61.7,
           "mfi": 72.1,
           "divergence": false,
           "rsi_oversold": false,
           "mfi_oversold": false
         },
         "monthly": {
-          "rsi": 70.7,
+          "rsi": 70.9,
           "mfi": 82.6,
           "divergence": false,
           "rsi_oversold": false,
@@ -793760,7 +793713,7 @@
       "timeframes": {
         "daily": {
           "rsi": 56.5,
-          "mfi": 50.6,
+          "mfi": 50.5,
           "divergence": false,
           "rsi_oversold": false,
           "mfi_oversold": false
@@ -793787,10 +793740,10 @@
       "name": "Consumer Discretionary ETF",
       "currency": "USD",
       "date": "2026-12-03",
-      "close": 120.77,
-      "pct_chg": -0.49,
+      "close": 120.7,
+      "pct_chg": -0.54,
       "market_regime": "횡보장",
-      "depth": -0.0241,
+      "depth": -0.0246,
       "rolling_high": 123.75,
       "stage": 0,
       "percentiles": {
@@ -793806,7 +793759,7 @@
       "is_record_drawdown": false,
       "timeframes": {
         "daily": {
-          "rsi": 57.5,
+          "rsi": 57.3,
           "mfi": 49.8,
           "divergence": false,
           "rsi_oversold": false,
@@ -793834,10 +793787,10 @@
       "name": "Utilities ETF",
       "currency": "USD",
       "date": "2026-12-03",
-      "close": 44.65,
-      "pct_chg": 0.34,
+      "close": 44.6,
+      "pct_chg": 0.21,
       "market_regime": "횡보장",
-      "depth": -0.045,
+      "depth": -0.0462,
       "rolling_high": 46.75,
       "stage": 0,
       "percentiles": {
@@ -793853,21 +793806,21 @@
       "is_record_drawdown": false,
       "timeframes": {
         "daily": {
-          "rsi": 66.1,
-          "mfi": 59.3,
+          "rsi": 65.7,
+          "mfi": 59.4,
           "divergence": false,
           "rsi_oversold": false,
           "mfi_oversold": false
         },
         "weekly": {
-          "rsi": 56.7,
+          "rsi": 56.5,
           "mfi": 59.2,
           "divergence": false,
           "rsi_oversold": false,
           "mfi_oversold": false
         },
         "monthly": {
-          "rsi": 58.8,
+          "rsi": 58.7,
           "mfi": 61.8,
           "divergence": false,
           "rsi_oversold": false,
@@ -793928,10 +793881,10 @@
       "name": "Real Estate ETF",
       "currency": "USD",
       "date": "2026-12-03",
-      "close": 43.89,
-      "pct_chg": 0.23,
+      "close": 43.82,
+      "pct_chg": 0.07,
       "market_regime": "횡보장",
-      "depth": -0.0381,
+      "depth": -0.0396,
       "rolling_high": 45.63,
       "stage": 0,
       "percentiles": {
@@ -793947,21 +793900,21 @@
       "is_record_drawdown": false,
       "timeframes": {
         "daily": {
-          "rsi": 54.5,
+          "rsi": 53.8,
           "mfi": 38.3,
           "divergence": false,
           "rsi_oversold": false,
           "mfi_oversold": false
         },
         "weekly": {
-          "rsi": 53.7,
+          "rsi": 53.3,
           "mfi": 62.2,
           "divergence": false,
           "rsi_oversold": false,
           "mfi_oversold": false
         },
         "monthly": {
-          "rsi": 58.0,
+          "rsi": 57.9,
           "mfi": 61.0,
           "divergence": false,
           "rsi_oversold": false,
@@ -793975,10 +793928,10 @@
       "name": "Communication Services ETF",
       "currency": "USD",
       "date": "2026-12-03",
-      "close": 108.63,
-      "pct_chg": -1.75,
+      "close": 108.43,
+      "pct_chg": -1.94,
       "market_regime": "횡보장",
-      "depth": -0.0871,
+      "depth": -0.0888,
       "rolling_high": 119.0,
       "stage": 0,
       "percentiles": {
@@ -793994,21 +793947,21 @@
       "is_record_drawdown": false,
       "timeframes": {
         "daily": {
-          "rsi": 54.6,
+          "rsi": 54.1,
           "mfi": 47.6,
           "divergence": false,
           "rsi_oversold": false,
           "mfi_oversold": false
         },
         "weekly": {
-          "rsi": 49.7,
+          "rsi": 49.5,
           "mfi": 50.4,
           "divergence": false,
           "rsi_oversold": false,
           "mfi_oversold": false
         },
         "monthly": {
-          "rsi": 54.8,
+          "rsi": 54.6,
           "mfi": 47.5,
           "divergence": false,
           "rsi_oversold": false,
@@ -794022,11 +793975,11 @@
       "name": "Cybersecurity ETF",
       "currency": "USD",
       "date": "2026-12-03",
-      "close": 110.74,
-      "pct_chg": 8.33,
+      "close": 111.32,
+      "pct_chg": 8.9,
       "market_regime": "횡보장",
       "depth": 0.0,
-      "rolling_high": 110.74,
+      "rolling_high": 111.32,
       "stage": 0,
       "percentiles": {
         "count": 25,
@@ -794041,21 +793994,21 @@
       "is_record_drawdown": false,
       "timeframes": {
         "daily": {
-          "rsi": 69.3,
+          "rsi": 69.8,
           "mfi": 69.2,
           "divergence": false,
           "rsi_oversold": false,
           "mfi_oversold": false
         },
         "weekly": {
-          "rsi": 62.3,
-          "mfi": 62.5,
+          "rsi": 62.6,
+          "mfi": 62.6,
           "divergence": false,
           "rsi_oversold": false,
           "mfi_oversold": false
         },
         "monthly": {
-          "rsi": 80.0,
+          "rsi": 80.2,
           "mfi": 64.1,
           "divergence": false,
           "rsi_oversold": false,
@@ -794069,32 +794022,32 @@
       "name": "Clean Energy ETF",
       "currency": "USD",
       "date": "2026-12-03",
-      "close": 15.42,
-      "pct_chg": 0.46,
+      "close": 15.49,
+      "pct_chg": 0.91,
       "market_regime": "횡보장",
       "depth": 0.0,
-      "rolling_high": 15.42,
+      "rolling_high": 15.49,
       "stage": 0,
       "percentiles": null,
       "episode_count": 0,
       "is_record_drawdown": false,
       "timeframes": {
         "daily": {
-          "rsi": 50.6,
+          "rsi": 51.4,
           "mfi": 36.8,
           "divergence": false,
           "rsi_oversold": false,
           "mfi_oversold": false
         },
         "weekly": {
-          "rsi": 40.7,
+          "rsi": 41.1,
           "mfi": 34.9,
           "divergence": false,
           "rsi_oversold": false,
           "mfi_oversold": false
         },
         "monthly": {
-          "rsi": 46.8,
+          "rsi": 47.1,
           "mfi": 40.3,
           "divergence": false,
           "rsi_oversold": false,
@@ -794108,10 +794061,10 @@
       "name": "Biotech ETF",
       "currency": "USD",
       "date": "2026-12-03",
-      "close": 164.4,
-      "pct_chg": 0.07,
+      "close": 164.94,
+      "pct_chg": 0.4,
       "market_regime": "횡보장",
-      "depth": -0.0489,
+      "depth": -0.0457,
       "rolling_high": 172.85,
       "stage": 0,
       "percentiles": {
@@ -794127,21 +794080,21 @@
       "is_record_drawdown": false,
       "timeframes": {
         "daily": {
-          "rsi": 64.0,
+          "rsi": 64.5,
           "mfi": 60.5,
           "divergence": false,
           "rsi_oversold": false,
           "mfi_oversold": false
         },
         "weekly": {
-          "rsi": 60.1,
+          "rsi": 60.3,
           "mfi": 34.6,
           "divergence": false,
           "rsi_oversold": false,
           "mfi_oversold": false
         },
         "monthly": {
-          "rsi": 73.3,
+          "rsi": 73.4,
           "mfi": 82.3,
           "divergence": false,
           "rsi_oversold": false,
@@ -794155,10 +794108,10 @@
       "name": "Regional Banks ETF",
       "currency": "USD",
       "date": "2026-12-03",
-      "close": 66.85,
-      "pct_chg": -2.34,
+      "close": 67.05,
+      "pct_chg": -2.05,
       "market_regime": "횡보장",
-      "depth": -0.1373,
+      "depth": -0.1347,
       "rolling_high": 77.49,
       "stage": 0,
       "percentiles": {
@@ -794174,21 +794127,21 @@
       "is_record_drawdown": false,
       "timeframes": {
         "daily": {
-          "rsi": 31.3,
+          "rsi": 31.9,
           "mfi": 25.5,
           "divergence": true,
           "rsi_oversold": false,
           "mfi_oversold": false
         },
         "weekly": {
-          "rsi": 40.1,
+          "rsi": 40.4,
           "mfi": 35.7,
           "divergence": false,
           "rsi_oversold": false,
           "mfi_oversold": false
         },
         "monthly": {
-          "rsi": 53.6,
+          "rsi": 53.9,
           "mfi": 66.5,
           "divergence": false,
           "rsi_oversold": false,
@@ -794249,32 +794202,32 @@
       "name": "Uranium ETF",
       "currency": "USD",
       "date": "2026-12-03",
-      "close": 31.29,
-      "pct_chg": 2.05,
+      "close": 31.37,
+      "pct_chg": 2.32,
       "market_regime": "횡보장",
       "depth": 0.0,
-      "rolling_high": 31.29,
+      "rolling_high": 31.37,
       "stage": 0,
       "percentiles": null,
       "episode_count": 0,
       "is_record_drawdown": false,
       "timeframes": {
         "daily": {
-          "rsi": 48.9,
-          "mfi": 36.5,
+          "rsi": 49.3,
+          "mfi": 36.7,
           "divergence": false,
           "rsi_oversold": false,
           "mfi_oversold": false
         },
         "weekly": {
-          "rsi": 35.1,
+          "rsi": 35.3,
           "mfi": 16.6,
           "divergence": false,
           "rsi_oversold": false,
           "mfi_oversold": true
         },
         "monthly": {
-          "rsi": 44.4,
+          "rsi": 44.5,
           "mfi": 29.5,
           "divergence": false,
           "rsi_oversold": false,
@@ -794288,32 +794241,32 @@
       "name": "US Treasury 7-10Y ETF",
       "currency": "USD",
       "date": "2026-12-03",
-      "close": 90.39,
-      "pct_chg": -0.02,
+      "close": 90.28,
+      "pct_chg": -0.14,
       "market_regime": "횡보장",
       "depth": 0.0,
-      "rolling_high": 90.39,
+      "rolling_high": 90.28,
       "stage": 0,
       "percentiles": null,
       "episode_count": 0,
       "is_record_drawdown": false,
       "timeframes": {
         "daily": {
-          "rsi": 46.0,
-          "mfi": 70.7,
+          "rsi": 44.7,
+          "mfi": 66.0,
           "divergence": false,
           "rsi_oversold": false,
           "mfi_oversold": false
         },
         "weekly": {
-          "rsi": 46.5,
+          "rsi": 46.0,
           "mfi": 56.3,
           "divergence": false,
           "rsi_oversold": false,
           "mfi_oversold": false
         },
         "monthly": {
-          "rsi": 49.2,
+          "rsi": 48.8,
           "mfi": 41.1,
           "divergence": false,
           "rsi_oversold": false,
@@ -794327,32 +794280,32 @@
       "name": "US Treasury 20Y+ ETF",
       "currency": "USD",
       "date": "2026-12-03",
-      "close": 79.86,
-      "pct_chg": 0.08,
+      "close": 79.79,
+      "pct_chg": -0.01,
       "market_regime": "횡보장",
       "depth": 0.0,
-      "rolling_high": 79.86,
+      "rolling_high": 79.7932,
       "stage": 0,
       "percentiles": null,
       "episode_count": 0,
       "is_record_drawdown": false,
       "timeframes": {
         "daily": {
-          "rsi": 46.0,
+          "rsi": 45.4,
           "mfi": 65.3,
           "divergence": false,
           "rsi_oversold": false,
           "mfi_oversold": false
         },
         "weekly": {
-          "rsi": 45.9,
+          "rsi": 45.7,
           "mfi": 42.7,
           "divergence": false,
           "rsi_oversold": false,
           "mfi_oversold": false
         },
         "monthly": {
-          "rsi": 44.0,
+          "rsi": 43.9,
           "mfi": 31.2,
           "divergence": false,
           "rsi_oversold": false,
@@ -794413,10 +794366,10 @@
       "name": "Japan ETF",
       "currency": "USD",
       "date": "2026-12-03",
-      "close": 91.87,
-      "pct_chg": 0.71,
+      "close": 91.65,
+      "pct_chg": 0.47,
       "market_regime": "횡보장",
-      "depth": -0.075,
+      "depth": -0.0772,
       "rolling_high": 99.32,
       "stage": 0,
       "percentiles": {
@@ -794432,21 +794385,21 @@
       "is_record_drawdown": false,
       "timeframes": {
         "daily": {
-          "rsi": 54.2,
+          "rsi": 53.5,
           "mfi": 50.9,
           "divergence": false,
           "rsi_oversold": false,
           "mfi_oversold": false
         },
         "weekly": {
-          "rsi": 49.6,
+          "rsi": 49.3,
           "mfi": 56.0,
           "divergence": false,
           "rsi_oversold": false,
           "mfi_oversold": false
         },
         "monthly": {
-          "rsi": 63.8,
+          "rsi": 63.5,
           "mfi": 66.2,
           "divergence": false,
           "rsi_oversold": false,
@@ -794460,10 +794413,10 @@
       "name": "Apple Inc.",
       "currency": "USD",
       "date": "2026-12-03",
-      "close": 346.89,
-      "pct_chg": -1.16,
+      "close": 346.75,
+      "pct_chg": -1.2,
       "market_regime": "횡보장",
-      "depth": -0.0325,
+      "depth": -0.0329,
       "rolling_high": 358.54,
       "stage": 0,
       "percentiles": {
@@ -794479,7 +794432,7 @@
       "is_record_drawdown": false,
       "timeframes": {
         "daily": {
-          "rsi": 48.0,
+          "rsi": 47.8,
           "mfi": 45.8,
           "divergence": false,
           "rsi_oversold": false,
@@ -794507,10 +794460,10 @@
       "name": "Amazon.Com Inc",
       "currency": "USD",
       "date": "2026-12-03",
-      "close": 258.67,
-      "pct_chg": -1.45,
+      "close": 258.85,
+      "pct_chg": -1.38,
       "market_regime": "횡보장",
-      "depth": -0.0893,
+      "depth": -0.0886,
       "rolling_high": 284.02,
       "stage": 0,
       "percentiles": {
@@ -794526,14 +794479,14 @@
       "is_record_drawdown": false,
       "timeframes": {
         "daily": {
-          "rsi": 51.0,
+          "rsi": 51.1,
           "mfi": 43.8,
           "divergence": false,
           "rsi_oversold": false,
           "mfi_oversold": false
         },
         "weekly": {
-          "rsi": 52.9,
+          "rsi": 53.0,
           "mfi": 39.2,
           "divergence": false,
           "rsi_oversold": false,
@@ -794554,10 +794507,10 @@
       "name": "Tesla, Inc. Common Stock",
       "currency": "USD",
       "date": "2026-12-03",
-      "close": 425.35,
-      "pct_chg": 0.18,
+      "close": 425.05,
+      "pct_chg": 0.11,
       "market_regime": "횡보장",
-      "depth": -0.1317,
+      "depth": -0.1323,
       "rolling_high": 489.88,
       "stage": 0,
       "percentiles": {
@@ -794573,7 +794526,7 @@
       "is_record_drawdown": false,
       "timeframes": {
         "daily": {
-          "rsi": 62.9,
+          "rsi": 62.8,
           "mfi": 52.3,
           "divergence": false,
           "rsi_oversold": false,
@@ -794601,10 +794554,10 @@
       "name": "BERKSHIRE HATHAWAY Class B",
       "currency": "USD",
       "date": "2026-12-03",
-      "close": 574.62,
-      "pct_chg": -0.23,
+      "close": 575.0,
+      "pct_chg": -0.17,
       "market_regime": "횡보장",
-      "depth": -0.0309,
+      "depth": -0.0303,
       "rolling_high": 592.94,
       "stage": 0,
       "percentiles": {
@@ -794620,21 +794573,21 @@
       "is_record_drawdown": false,
       "timeframes": {
         "daily": {
-          "rsi": 56.6,
+          "rsi": 57.0,
           "mfi": 42.0,
           "divergence": false,
           "rsi_oversold": false,
           "mfi_oversold": false
         },
         "weekly": {
-          "rsi": 66.6,
+          "rsi": 66.8,
           "mfi": 72.2,
           "divergence": false,
           "rsi_oversold": false,
           "mfi_oversold": false
         },
         "monthly": {
-          "rsi": 67.6,
+          "rsi": 67.7,
           "mfi": 70.3,
           "divergence": false,
           "rsi_oversold": false,
@@ -794648,10 +794601,10 @@
       "name": "Eli Lilly & Co.",
       "currency": "USD",
       "date": "2026-12-03",
-      "close": 1390.91,
-      "pct_chg": -1.39,
+      "close": 1391.4,
+      "pct_chg": -1.36,
       "market_regime": "횡보장",
-      "depth": -0.0364,
+      "depth": -0.0361,
       "rolling_high": 1443.5,
       "stage": 0,
       "percentiles": {
@@ -794667,14 +794620,14 @@
       "is_record_drawdown": false,
       "timeframes": {
         "daily": {
-          "rsi": 54.5,
+          "rsi": 54.6,
           "mfi": 51.1,
           "divergence": false,
           "rsi_oversold": false,
           "mfi_oversold": false
         },
         "weekly": {
-          "rsi": 62.6,
+          "rsi": 62.7,
           "mfi": 68.0,
           "divergence": false,
           "rsi_oversold": false,
@@ -794695,10 +794648,10 @@
       "name": "Walmart Inc. Common Stock",
       "currency": "USD",
       "date": "2026-12-03",
-      "close": 126.08,
-      "pct_chg": -0.44,
+      "close": 125.99,
+      "pct_chg": -0.51,
       "market_regime": "횡보장",
-      "depth": -0.0583,
+      "depth": -0.0589,
       "rolling_high": 133.88,
       "stage": 0,
       "percentiles": {
@@ -794714,21 +794667,21 @@
       "is_record_drawdown": false,
       "timeframes": {
         "daily": {
-          "rsi": 50.5,
+          "rsi": 50.2,
           "mfi": 38.4,
           "divergence": false,
           "rsi_oversold": false,
           "mfi_oversold": false
         },
         "weekly": {
-          "rsi": 58.7,
+          "rsi": 58.6,
           "mfi": 78.0,
           "divergence": false,
           "rsi_oversold": false,
           "mfi_oversold": false
         },
         "monthly": {
-          "rsi": 64.5,
+          "rsi": 64.4,
           "mfi": 55.3,
           "divergence": false,
           "rsi_oversold": false,
@@ -794742,10 +794695,10 @@
       "name": "VISA Inc.",
       "currency": "USD",
       "date": "2026-12-03",
-      "close": 431.9,
-      "pct_chg": -0.28,
+      "close": 431.0,
+      "pct_chg": -0.49,
       "market_regime": "횡보장",
-      "depth": -0.0107,
+      "depth": -0.0128,
       "rolling_high": 436.57,
       "stage": 0,
       "percentiles": {
@@ -794761,21 +794714,21 @@
       "is_record_drawdown": false,
       "timeframes": {
         "daily": {
-          "rsi": 61.6,
+          "rsi": 60.8,
           "mfi": 59.9,
           "divergence": false,
           "rsi_oversold": false,
           "mfi_oversold": false
         },
         "weekly": {
-          "rsi": 69.7,
+          "rsi": 69.5,
           "mfi": 62.9,
           "divergence": false,
           "rsi_oversold": false,
           "mfi_oversold": false
         },
         "monthly": {
-          "rsi": 71.7,
+          "rsi": 71.6,
           "mfi": 64.5,
           "divergence": false,
           "rsi_oversold": false,
@@ -794789,10 +794742,10 @@
       "name": "Costco Wholesale Corp",
       "currency": "USD",
       "date": "2026-12-03",
-      "close": 1094.64,
-      "pct_chg": 0.4,
+      "close": 1095.69,
+      "pct_chg": 0.5,
       "market_regime": "횡보장",
-      "depth": -0.0029,
+      "depth": -0.0019,
       "rolling_high": 1097.81,
       "stage": 0,
       "percentiles": {
@@ -794808,14 +794761,14 @@
       "is_record_drawdown": false,
       "timeframes": {
         "daily": {
-          "rsi": 67.2,
+          "rsi": 67.4,
           "mfi": 60.9,
           "divergence": false,
           "rsi_oversold": false,
           "mfi_oversold": false
         },
         "weekly": {
-          "rsi": 73.8,
+          "rsi": 74.1,
           "mfi": 82.3,
           "divergence": false,
           "rsi_oversold": false,
@@ -794836,10 +794789,10 @@
       "name": "Johnson & Johnson",
       "currency": "USD",
       "date": "2026-12-03",
-      "close": 264.52,
-      "pct_chg": -1.12,
+      "close": 264.33,
+      "pct_chg": -1.2,
       "market_regime": "횡보장",
-      "depth": -0.0697,
+      "depth": -0.0703,
       "rolling_high": 284.33,
       "stage": 0,
       "percentiles": {
@@ -794855,21 +794808,21 @@
       "is_record_drawdown": false,
       "timeframes": {
         "daily": {
-          "rsi": 43.5,
+          "rsi": 43.4,
           "mfi": 36.3,
           "divergence": false,
           "rsi_oversold": false,
           "mfi_oversold": false
         },
         "weekly": {
-          "rsi": 52.9,
+          "rsi": 52.8,
           "mfi": 48.3,
           "divergence": false,
           "rsi_oversold": false,
           "mfi_oversold": false
         },
         "monthly": {
-          "rsi": 73.4,
+          "rsi": 73.3,
           "mfi": 76.7,
           "divergence": false,
           "rsi_oversold": false,
@@ -794883,10 +794836,10 @@
       "name": "Mastercard Incorporated",
       "currency": "USD",
       "date": "2026-12-03",
-      "close": 671.77,
-      "pct_chg": -0.06,
+      "close": 666.83,
+      "pct_chg": -0.8,
       "market_regime": "횡보장",
-      "depth": -0.0013,
+      "depth": -0.0087,
       "rolling_high": 672.68,
       "stage": 0,
       "percentiles": {
@@ -794902,21 +794855,21 @@
       "is_record_drawdown": false,
       "timeframes": {
         "daily": {
-          "rsi": 63.5,
+          "rsi": 60.5,
           "mfi": 53.0,
           "divergence": false,
           "rsi_oversold": false,
           "mfi_oversold": false
         },
         "weekly": {
-          "rsi": 69.2,
+          "rsi": 68.5,
           "mfi": 61.4,
           "divergence": false,
           "rsi_oversold": false,
           "mfi_oversold": false
         },
         "monthly": {
-          "rsi": 69.2,
+          "rsi": 68.7,
           "mfi": 55.2,
           "divergence": false,
           "rsi_oversold": false,
@@ -794930,10 +794883,10 @@
       "name": "ABBVIE INC.",
       "currency": "USD",
       "date": "2026-12-03",
-      "close": 285.6,
-      "pct_chg": -0.21,
+      "close": 286.37,
+      "pct_chg": 0.06,
       "market_regime": "횡보장",
-      "depth": -0.0489,
+      "depth": -0.0463,
       "rolling_high": 300.28,
       "stage": 0,
       "percentiles": {
@@ -794949,21 +794902,21 @@
       "is_record_drawdown": false,
       "timeframes": {
         "daily": {
-          "rsi": 47.1,
+          "rsi": 47.9,
           "mfi": 47.6,
           "divergence": false,
           "rsi_oversold": false,
           "mfi_oversold": false
         },
         "weekly": {
-          "rsi": 62.8,
+          "rsi": 63.4,
           "mfi": 67.3,
           "divergence": false,
           "rsi_oversold": false,
           "mfi_oversold": false
         },
         "monthly": {
-          "rsi": 73.6,
+          "rsi": 74.0,
           "mfi": 74.6,
           "divergence": false,
           "rsi_oversold": false,
@@ -794977,11 +794930,11 @@
       "name": "Palo Alto Networks, Inc. Common Stock",
       "currency": "USD",
       "date": "2026-12-03",
-      "close": 461.91,
-      "pct_chg": 14.17,
+      "close": 464.61,
+      "pct_chg": 14.84,
       "market_regime": "횡보장",
       "depth": 0.0,
-      "rolling_high": 461.91,
+      "rolling_high": 464.61,
       "stage": 0,
       "percentiles": {
         "count": 17,
@@ -794996,21 +794949,21 @@
       "is_record_drawdown": false,
       "timeframes": {
         "daily": {
-          "rsi": 74.0,
-          "mfi": 67.9,
+          "rsi": 74.3,
+          "mfi": 68.1,
           "divergence": false,
           "rsi_oversold": false,
           "mfi_oversold": false
         },
         "weekly": {
-          "rsi": 66.1,
-          "mfi": 62.3,
+          "rsi": 66.4,
+          "mfi": 62.4,
           "divergence": false,
           "rsi_oversold": false,
           "mfi_oversold": false
         },
         "monthly": {
-          "rsi": 77.8,
+          "rsi": 78.0,
           "mfi": 66.2,
           "divergence": false,
           "rsi_oversold": false,
@@ -795024,7 +794977,7 @@
       "name": "Chevron Corporation",
       "currency": "USD",
       "date": "2026-12-03",
-      "close": 212.33,
+      "close": 212.32,
       "pct_chg": -1.55,
       "market_regime": "횡보장",
       "depth": -0.0985,
@@ -795071,10 +795024,10 @@
       "name": "Coca-Cola Company",
       "currency": "USD",
       "date": "2026-12-03",
-      "close": 94.85,
-      "pct_chg": 0.29,
+      "close": 94.89,
+      "pct_chg": 0.33,
       "market_regime": "횡보장",
-      "depth": -0.0412,
+      "depth": -0.0408,
       "rolling_high": 98.93,
       "stage": 0,
       "percentiles": {
@@ -795090,21 +795043,21 @@
       "is_record_drawdown": false,
       "timeframes": {
         "daily": {
-          "rsi": 49.3,
+          "rsi": 49.4,
           "mfi": 47.7,
           "divergence": false,
           "rsi_oversold": false,
           "mfi_oversold": false
         },
         "weekly": {
-          "rsi": 63.4,
+          "rsi": 63.5,
           "mfi": 44.9,
           "divergence": false,
           "rsi_oversold": false,
           "mfi_oversold": false
         },
         "monthly": {
-          "rsi": 75.0,
+          "rsi": 75.1,
           "mfi": 77.2,
           "divergence": false,
           "rsi_oversold": false,
@@ -795159,16 +795112,63 @@
         }
       }
     },
+    "MRK": {
+      "category": "개별종목",
+      "symb": "MRK",
+      "name": "Merck & Co., Inc.",
+      "currency": "USD",
+      "date": "2026-12-03",
+      "close": 142.99,
+      "pct_chg": 0.19,
+      "market_regime": "횡보장",
+      "depth": -0.0806,
+      "rolling_high": 155.53,
+      "stage": 0,
+      "percentiles": {
+        "count": 32,
+        "p50": -0.0814,
+        "p25": -0.120575,
+        "p10": -0.21043,
+        "recovery_days_min": 7,
+        "recovery_days_median": 49,
+        "recovery_days_max": 1349
+      },
+      "episode_count": 33,
+      "is_record_drawdown": false,
+      "timeframes": {
+        "daily": {
+          "rsi": 50.7,
+          "mfi": 68.9,
+          "divergence": false,
+          "rsi_oversold": false,
+          "mfi_oversold": false
+        },
+        "weekly": {
+          "rsi": 55.5,
+          "mfi": 54.8,
+          "divergence": false,
+          "rsi_oversold": false,
+          "mfi_oversold": false
+        },
+        "monthly": {
+          "rsi": 67.9,
+          "mfi": 79.1,
+          "divergence": false,
+          "rsi_oversold": false,
+          "mfi_oversold": false
+        }
+      }
+    },
     "UNP": {
       "category": "개별종목",
       "symb": "UNP",
       "name": "Union Pacific",
       "currency": "USD",
       "date": "2026-12-03",
-      "close": 301.96,
-      "pct_chg": -0.52,
+      "close": 302.0,
+      "pct_chg": -0.51,
       "market_regime": "횡보장",
-      "depth": -0.0234,
+      "depth": -0.0232,
       "rolling_high": 309.19,
       "stage": 0,
       "percentiles": {
@@ -795212,10 +795212,10 @@
       "name": "Honeywell",
       "currency": "USD",
       "date": "2026-12-03",
-      "close": 237.32,
-      "pct_chg": 0.44,
+      "close": 236.8,
+      "pct_chg": 0.22,
       "market_regime": "횡보장",
-      "depth": -0.0795,
+      "depth": -0.0815,
       "rolling_high": 257.81,
       "stage": 0,
       "percentiles": {
@@ -795231,21 +795231,21 @@
       "is_record_drawdown": false,
       "timeframes": {
         "daily": {
-          "rsi": 66.4,
-          "mfi": 65.5,
+          "rsi": 66.0,
+          "mfi": 65.7,
           "divergence": false,
           "rsi_oversold": false,
           "mfi_oversold": false
         },
         "weekly": {
-          "rsi": 58.4,
-          "mfi": 73.5,
+          "rsi": 58.1,
+          "mfi": 73.6,
           "divergence": false,
           "rsi_oversold": false,
           "mfi_oversold": false
         },
         "monthly": {
-          "rsi": 55.8,
+          "rsi": 55.7,
           "mfi": 52.6,
           "divergence": false,
           "rsi_oversold": false,
@@ -795306,7 +795306,7 @@
       "name": "Linde",
       "currency": "USD",
       "date": "2026-12-03",
-      "close": 528.14,
+      "close": 528.12,
       "pct_chg": 1.26,
       "market_regime": "횡보장",
       "depth": -0.0307,
@@ -795353,10 +795353,10 @@
       "name": "ConocoPhillips",
       "currency": "USD",
       "date": "2026-12-03",
-      "close": 137.51,
-      "pct_chg": -2.25,
+      "close": 140.1,
+      "pct_chg": -0.41,
       "market_regime": "횡보장",
-      "depth": -0.1073,
+      "depth": -0.0904,
       "rolling_high": 154.03,
       "stage": 0,
       "percentiles": {
@@ -795372,21 +795372,21 @@
       "is_record_drawdown": false,
       "timeframes": {
         "daily": {
-          "rsi": 49.1,
+          "rsi": 54.0,
           "mfi": 65.0,
           "divergence": false,
           "rsi_oversold": false,
           "mfi_oversold": false
         },
         "weekly": {
-          "rsi": 55.9,
+          "rsi": 57.4,
           "mfi": 44.4,
           "divergence": false,
           "rsi_oversold": false,
           "mfi_oversold": false
         },
         "monthly": {
-          "rsi": 60.4,
+          "rsi": 61.4,
           "mfi": 62.3,
           "divergence": false,
           "rsi_oversold": false,
