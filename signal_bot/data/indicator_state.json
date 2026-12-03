@@ -114,7 +114,7 @@
     },
     "monthly": {
       "rsi_oversold": false,
-      "mfi_oversold": true,
+      "mfi_oversold": false,
       "divergence": false
     }
   },
@@ -1145,8 +1145,8 @@
       "divergence": false
     },
     "weekly": {
-      "rsi_oversold": true,
-      "mfi_oversold": true,
+      "rsi_oversold": false,
+      "mfi_oversold": false,
       "divergence": false
     },
     "monthly": {
@@ -1367,7 +1367,7 @@
     },
     "weekly": {
       "rsi_oversold": false,
-      "mfi_oversold": true,
+      "mfi_oversold": false,
       "divergence": false
     },
     "monthly": {
@@ -1618,7 +1618,7 @@
     "daily": {
       "rsi_oversold": false,
       "mfi_oversold": false,
-      "divergence": false
+      "divergence": true
     },
     "weekly": {
       "rsi_oversold": false,
@@ -1656,7 +1656,7 @@
     },
     "weekly": {
       "rsi_oversold": false,
-      "mfi_oversold": true,
+      "mfi_oversold": false,
       "divergence": false
     },
     "monthly": {
@@ -1856,17 +1856,17 @@
     "daily": {
       "rsi_oversold": true,
       "mfi_oversold": true,
-      "divergence": false
+      "divergence": true
     },
     "weekly": {
       "rsi_oversold": false,
       "mfi_oversold": false,
-      "divergence": false
+      "divergence": true
     },
     "monthly": {
       "rsi_oversold": false,
       "mfi_oversold": false,
-      "divergence": false
+      "divergence": true
     }
   },
   "NFLX": {
@@ -2704,12 +2704,12 @@
   },
   "IBIT": {
     "daily": {
-      "rsi_oversold": false,
-      "mfi_oversold": false,
-      "divergence": false
+      "rsi_oversold": true,
+      "mfi_oversold": true,
+      "divergence": true
     },
     "weekly": {
-      "rsi_oversold": false,
+      "rsi_oversold": true,
       "mfi_oversold": false,
       "divergence": false
     },
