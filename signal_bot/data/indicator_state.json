@@ -1062,7 +1062,7 @@
     "weekly": {
       "rsi_oversold": false,
       "mfi_oversold": true,
-      "divergence": true
+      "divergence": false
     },
     "monthly": {
       "rsi_oversold": false,
