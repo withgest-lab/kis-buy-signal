@@ -209,10 +209,10 @@
   },
   "JPM": {
     "episode_start_date": "2026-09-04",
-    "last_stage_notified": 1
+    "last_stage_notified": 2
   },
   "V": {
-    "episode_start_date": null,
+    "episode_start_date": "2026-12-10",
     "last_stage_notified": 0
   },
   "JNJ": {
@@ -224,7 +224,7 @@
     "last_stage_notified": 1
   },
   "MA": {
-    "episode_start_date": null,
+    "episode_start_date": "2026-12-10",
     "last_stage_notified": 0
   },
   "ABBV": {
@@ -468,7 +468,7 @@
     "last_stage_notified": 2
   },
   "PG": {
-    "episode_start_date": null,
+    "episode_start_date": "2026-12-10",
     "last_stage_notified": 0
   },
   "MS": {
@@ -641,6 +641,6 @@
   },
   "CRWD": {
     "episode_start_date": "2026-12-07",
-    "last_stage_notified": 0
+    "last_stage_notified": 1
   }
 }
