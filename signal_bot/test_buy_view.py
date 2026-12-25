@@ -33,6 +33,31 @@ class MovesTest(unittest.TestCase):
         self.assertIsNone(bv.retrace(c))
 
 
+class LineCasesTest(unittest.TestCase):
+    """화면 signals/drop-cases.js와 같은 규칙인지 — 같은 가상 시계열을 drop-cases.test.js도 쓴다."""
+
+    def test_one_case_per_decline_from_first_touch(self):
+        c = np.array([100, 95, 88] + [80] * 300 + [110] + [110] * 300, dtype=float)
+        r = bv.line_cases(c, _depth(c), -0.10)
+        self.assertEqual(len(r), 1)
+        self.assertAlmostEqual(r[0], 80 / 88 - 1)
+
+    def test_new_case_only_after_new_high_and_one_year(self):
+        c = np.array([100, 88, 99, 88, 101, 90] + [120] * 260 + [100], dtype=float)
+        r = bv.line_cases(c, _depth(c), -0.10)
+        self.assertEqual(len(r), 2)                                   # 회복 없이 다시 내려간 것·1년이 안 된 마지막 하락은 세지 않음
+
+    def test_group_cases_uses_each_tickers_own_line(self):
+        a = np.array([100, 90] + [120] * 260, dtype=float)
+        b = np.array([100, 70] + [60] * 260, dtype=float)
+        rows = [(a, _depth(a), {"count": 12, "p50": -0.05, "p25": -0.20, "p10": -0.40}),
+                (b, _depth(b), {"count": 9, "p50": -0.10, "p25": -0.25, "p10": -0.28}), (a, _depth(a), None)]
+        g = bv.group_cases(rows)
+        self.assertEqual((g["1"]["n"], g["1"]["up"], g["1"]["tickers"]), (2, 1, 2))
+        self.assertEqual((g["2"]["n"], g["2"]["up"]), (1, 0))
+        self.assertNotIn("3", g)                                      # b는 과거 하락 10번 미만이라 3단계 선을 쓰지 않음
+
+
 class DaysDeeperTest(unittest.TestCase):
     def test_share_uses_only_days_before_current_drawdown(self):
         # 4년 동안 0~-40% 오르내린 뒤 신고가, 그 다음 -30% 하락 중

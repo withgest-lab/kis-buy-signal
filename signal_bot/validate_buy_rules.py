@@ -2,6 +2,7 @@
 
     uv run python -m signal_bot.validate_buy_rules                # 배포된 데이터(공개 URL)
     uv run python -m signal_bot.validate_buy_rules docs           # 로컬 docs/ (export_dashboard 실행 후)
+    uv run python -m signal_bot.validate_buy_rules --only=6       # 근거 세는 법(⑥)만
 
 워크포워드: 과거 매일, 그날까지의 국면·날짜만으로 판단을 다시 내리고(미래 정보 미사용) 그 뒤 1년 수익률과
 6개월 안 추가 하락(-15% 이상)을 모은다. 표의 '일수'는 1년 뒤 결과가 있는 날 수, '하락'은 그 판단이 나온 하락 국면 중
@@ -33,6 +34,11 @@
     흔한 가격대도 걸렸다 — 2단계·급등 제외만의 1차 날은 한 번에 1년 뒤 +13.4%·손해 27%로 아무 때나와 같았다. '지난 날 중 이보다
     깊었던 날 25% 이하'를 더하자 1차 날 한 번에 +14.3% → +16.2%, 3분할 +8.1%·21% → +8.9%·20%(①). 2단계지만 흔한 날(deep)은
     그날 사면 +11.2%·34%(아무 때나 +13.5%·30%), 기다렸다 1차 때 사면 +16.3%·28%(④ deep) → '더 기다리기'(조건부 아님).
+ ⑥ 근거 세는 법(2026-12-25): 근거를 '날짜마다' 세면 오래 끈 하락 한두 번이 결과를 좌우해 보인다(NVDA +150%의 94%가 두 번의 하락).
+    '하락 한 번 = 표본 하나'로 바꿔 같은 규칙(이 종목/묶음 선택·보류·급등 뒤)을 돌린 결과, 하락마다 칩이 처음 매수가 된 날 산 1년 뒤:
+    날짜마다 767번 +16.1%·손해 27.5%·나쁜 10% -19.0% vs 하락마다 735번 +15.8%·29.4%·-19.6%, 게다가 하락마다 방식이 보류한 날이
+    오히려 +20.7%·19.2%로 좋았다(걸러내기 실패). 미리 정한 기준(셋 다 나빠지지 않을 것)에 못 미쳐 판단은 날짜마다를 유지하고,
+    하락마다 센 값은 화면의 사례 표시에만 쓴다(buy_view.group_cases). 다시 보기: python -m signal_bot.validate_buy_rules --only=6
  변동성 맞춤 간격은 묶음 안에서 체결률을 벌려(변동성 3분위별 2차 체결 묶음 간격 50/57/50% vs 맞춤 61/59/42%) 쓰지 않고,
  1차 신호가 적어 전체 간격을 쓰는 묶음(비트코인)만 scale_for_vol로 넓힌다.
 
@@ -50,9 +56,10 @@
 """
 
 import json
+import os
 import sys
 import urllib.request
-from concurrent.futures import ThreadPoolExecutor
+from concurrent.futures import ProcessPoolExecutor, ThreadPoolExecutor
 from pathlib import Path
 
 import numpy as np
@@ -259,24 +266,163 @@ def wait_rule_check(group_days: dict, min_n: int = 200) -> None:
         print(f"   {k:14s} {len(o['now']):6d}일  {pc(o['now'])} | {pc(o['wait'])} | {pc(o['old'])} | {pc(o['new'])}")
 
 
-def main(src: str = DEFAULT_BASE) -> None:
-    get = _loader(src)
-    scores = get("scores.json")
-    cats = {t["symb"]: t["category"] for t in scores["tickers"]}
+def count_rule_check(group_days: dict) -> None:
+    """⑥ 근거를 '날짜마다' 세기(지금) vs '하락 한 번 = 표본 하나'로 세기(2026-12-25). 같은 규칙(급등 뒤 wait_better, 보류 weak_edge,
+    이 종목 사례 5번 이상이면 이 종목·아니면 묶음)을 두 가지 근거로 돌려, 하락마다 칩이 처음 '매수'가 된 날(1년 넘게 이어지면 다시)
+    산 1년 뒤를 견준다. 그날까지 1년이 끝난 자료만 쓰고, 근거는 달마다 한 번 갱신한다."""
+    def firsts(tiers, eps, tier):
+        """tier가 하락마다 처음 나온 날(그 하락에서 1년이 지나 또 나오면 다시 하나)"""
+        out, last, cur = [], -H, 0
+        for i, t in enumerate(tiers):
+            if t != tier:
+                continue
+            if eps[i] != cur or i - last >= H:
+                out.append(i)
+                cur, last = eps[i], i
+        return out
 
-    def walk(symb):
+    acc: dict = {}
+    def add(key, d, *v):
+        acc.setdefault(key, []).append((d, *v))
+    tiers_all = buy_view.BUY_TIERS + ("hot",)
+    for g, ds in group_days.items():
+        for s, w in enumerate(ds):
+            c, tiers, eps, f12, dates = w["close"], w["tiers"], w["eps"], w["f12"], w["dates"]
+            n = len(c)
+            nxt = buy_view._next_buy(tiers, eps)
+            for i in range(H, n - H):
+                add((g, "base"), dates[i + H], f12[i], 0)
+                add((g, s, "base"), dates[i + H], f12[i], 0)
+            for t in tiers_all:
+                first = set(firsts(tiers, eps, t))
+                for i in range(n - H):
+                    if tiers[i] != t:
+                        continue
+                    for m in ("day",) + (("ep",) if i in first else ()):
+                        add((m, g, t), dates[i + H], f12[i], (s, int(eps[i])))
+                        add((m, g, s, t), dates[i + H], f12[i], int(eps[i]))
+                    if t == "hot":
+                        j = int(nxt[i])
+                        if j < 0:
+                            j = i + 1
+                            while j < n and eps[j] == eps[i]:
+                                j += 1
+                        if j + H < n:
+                            for m in ("day",) + (("ep",) if i in first else ()):
+                                add((m, g, "wv"), dates[j + H], f12[i], f12[j])
+    idx = {k: sorted(v, key=lambda x: x[0]) for k, v in acc.items()}
+    ends = {k: np.array([x[0] for x in v]) for k, v in idx.items()}
+    vals = {k: np.array([x[1] for x in v], dtype=float) for k, v in idx.items()}
+    cache: dict = {}
+
+    def as_of(key, month, need_ep=0, need_n=0):
+        k = (key, month, need_ep)
+        if k not in cache:
+            r = None
+            if key in ends:
+                m = int(np.searchsorted(ends[key], month, side="left"))
+                if m and m >= need_n and (not need_ep or len({x[2] for x in idx[key][:m]}) >= need_ep):
+                    v = vals[key][:m]
+                    r = {"med12": float(np.median(v)), "loss": float(np.mean(v < 0))}
+            cache[k] = r
+        return cache[k]
+
+    def wait_ok(m, g, month):
+        """급등 뒤 하락을 매수로 볼 수 있나(기다린 쪽이 낫지 않았음). 자료가 모자라면 기다리기 유지."""
+        k = ("w", m, g, month)
+        if k not in cache:
+            key, r = (m, g, "wv"), False
+            if key in ends:
+                q = int(np.searchsorted(ends[key], month, side="left"))
+                if q >= (200 if m == "day" else buy_view.MIN_ANCHORS):
+                    a = np.array([[x[1], x[2]] for x in idx[key][:q]], dtype=float)
+                    r = not buy_view.wait_better({"now12": np.median(a[:, 0]), "now_loss": np.mean(a[:, 0] < 0),
+                                                  "wait12": np.median(a[:, 1]), "wait_loss": np.mean(a[:, 1] < 0)})
+            cache[k] = r
+        return cache[k]
+
+    def weak(m, g, s, t, month):
+        e = as_of((m, g, s, t), month, need_ep=buy_view.MIN_SELF_EPISODES)
+        b = as_of((g, s, "base"), month) if e else None
+        if not e or not b:
+            e, b = as_of((m, g, t), month, need_n=200 if m == "day" else buy_view.MIN_ANCHORS), as_of((g, "base"), month, need_n=200)
+        if not e or not b:
+            return None
+        return buy_view.weak_edge(buy_view.compare(e, b))
+
+    res: dict = {"day": [], "ep": []}
+    held = {"day": [], "ep": []}
+    for g, ds in group_days.items():
+        for s, w in enumerate(ds):
+            n = len(w["close"])
+            for m in res:
+                cur, last, hcur = 0, -H, 0
+                for i in range(n - H):
+                    t = w["tiers"][i]
+                    if t not in tiers_all:
+                        continue
+                    e, month = int(w["eps"][i]), w["dates"][i][:7]
+                    if e == cur and i - last < H:
+                        continue
+                    if t == "hot" and not wait_ok(m, g, month):
+                        continue
+                    k = weak(m, g, s, t, month)
+                    if k is None:
+                        continue
+                    if k:
+                        if e != hcur:
+                            held[m].append((g, w["f12"][i]))
+                            hcur = e
+                        continue
+                    res[m].append((g, w["f12"][i]))
+                    cur, last = e, i
+    line = lambda a: f"{len(a):5d}번 {np.median(a) * 100:+6.1f}% 손해 {np.mean(a < 0) * 100:4.1f}% 나쁜10% {np.percentile(a, 10) * 100:+6.1f}%"
+    print("\n[3분할 ⑥ 근거 세는 법 — 하락마다 칩이 처음 매수가 된 날 산 1년 뒤]")
+    for m, name in (("day", "날짜마다(지금)"), ("ep", "하락마다")):
+        print(f"   {name:12s} 매수 {line(np.array([x[1] for x in res[m]]))} | 보류한 날 {line(np.array([x[1] for x in held[m]]))}")
+    for g in sorted(group_days):
+        a, b = (np.array([x[1] for x in res[m] if x[0] == g]) for m in ("day", "ep"))
+        if len(a) and len(b):
+            print(f"   {g:8s} 날짜 {line(a)} | 하락 {line(b)}")
+        else:
+            print(f"   {g:8s} 날짜 {len(a)}번 | 하락 {len(b)}번")
+
+
+def _walk_one(args: tuple) -> tuple:
+    symb, uw = args
+    if uw is None or len(uw) < 3 * buy_view.BARS_1Y:
+        return symb, None
+    c = np.array([r["close"] for r in uw], dtype=float)
+    d = np.array([r["depth"] for r in uw], dtype=float)
+    return symb, buy_view.walk_days(c, d, [r["date"] for r in uw])
+
+
+def load_days(src: str) -> tuple[dict, dict]:
+    """(종목 → 분류, 종목 → 판단 일별 배열). 받기는 스레드, 일별 판단 계산은 프로세스로 나눠 돌린다."""
+    get = _loader(src)
+    cats = {t["symb"]: t["category"] for t in get("scores.json")["tickers"]}
+
+    def fetch(symb):
         try:
-            uw = get(f"detail/{symb}.json")["underwater"]
+            return symb, get(f"detail/{symb}.json")["underwater"]
         except Exception:
             return symb, None
-        if len(uw) < 3 * buy_view.BARS_1Y:
-            return symb, None
-        c = np.array([r["close"] for r in uw], dtype=float)
-        d = np.array([r["depth"] for r in uw], dtype=float)
-        return symb, buy_view.walk_days(c, d, [r["date"] for r in uw])
 
     with ThreadPoolExecutor(12) as pool:
-        days = {s: a for s, a in pool.map(walk, cats) if a is not None}
+        raw = list(pool.map(fetch, cats))
+    with ProcessPoolExecutor(max(1, min(6, (os.cpu_count() or 2) - 2))) as pool:
+        return cats, {s: a for s, a in pool.map(_walk_one, raw, chunksize=4) if a is not None}
+
+
+def main(src: str = DEFAULT_BASE, only: str | None = None) -> None:
+    cats, days = load_days(src)
+    if only == "6":          # 근거 세는 법만 다시 볼 때(전체 표는 몇 분 걸린다)
+        by_g: dict = {}
+        for s, w in days.items():
+            if s != "IBIT":
+                by_g.setdefault(buy_view.group_of(cats[s]), []).append(w)
+        count_rule_check(by_g)
+        return
     walks = {s: buy_view.walk_forward(None, None, days=w) for s, w in days.items()}
     print(f"종목 {len(walks)}개 (상장 3년 이상)")
 
@@ -321,7 +467,9 @@ def main(src: str = DEFAULT_BASE) -> None:
     for g, ds in group_days.items():
         plan_table(f"{g} {len(ds)}종목", ds)
     plan_checks(group_days)
+    count_rule_check(group_days)
 
 
 if __name__ == "__main__":
-    main(sys.argv[1] if len(sys.argv) > 1 else DEFAULT_BASE)
+    args = [a for a in sys.argv[1:] if not a.startswith("--")]
+    main(args[0] if args else DEFAULT_BASE, only="6" if "--only=6" in sys.argv else None)

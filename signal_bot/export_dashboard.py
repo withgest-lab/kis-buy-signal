@@ -178,13 +178,17 @@ def _attach_buy(tickers: list[dict], series_by: dict, baseline: dict) -> dict:
     walks = {s: buy_view.walk_forward(None, None, days=d) for s, d in days.items()}
     by_group: dict = {}
     days_by_group: dict = {}
+    lines_by_group: dict = {}
     for t in tickers:
         if t["symb"] in mdd.BASELINE_PROXY or t["symb"] not in walks:
             continue
         g = buy_view.group_of(t["category"])
         by_group.setdefault(g, []).append(walks[t["symb"]])
         days_by_group.setdefault(g, []).append(days[t["symb"]])
-    groups = {g: buy_view.pool(accs) for g, accs in by_group.items()}
+        uw = series_by[t["symb"]]
+        lines_by_group.setdefault(g, []).append((uw["close"].to_numpy(), uw["depth"].to_numpy(), t.get("percentiles")))
+    # cases = 단계 선에 닿은 하락을 한 번씩 센 결과(화면의 '비슷한 종목' 줄 — 칩 판단은 날짜마다 센 tiers를 쓴다)
+    groups = {g: {**buy_view.pool(accs), "cases": buy_view.group_cases(lines_by_group[g])} for g, accs in by_group.items()}
     # 3분할 간격·백테스트·기다린 비용: 묶음별(1차 신호가 MIN_ANCHORS개 미만인 묶음은 전체 묶음 값)
     plans = {g: buy_view.plan_stats(ds) for g, ds in days_by_group.items()}
     plan_all = buy_view.plan_stats([d for ds in days_by_group.values() for d in ds])

@@ -475,6 +475,40 @@ def hot_release(close: np.ndarray, limit: float = HOT_NET_1Y) -> Optional[dict]:
     return {"price": _r(price), "gap": _r(price / c[-1] - 1), "days": days}
 
 
+def line_cases(close: np.ndarray, depth: np.ndarray, level: float) -> list[float]:
+    """낙폭이 level(음수)에 닿은 하락들의 1년 뒤 수익률 - 하락 한 번(신고가 → 다음 신고가) = 사례 하나, 그 하락에서 처음 닿은 날
+    종가에 산 것으로 본다. 1년이 안 된 하락은 뺀다. 화면의 이 종목 사례(portfolio signals/drop-cases.js findCases)와 같은 규칙."""
+    c, d = np.asarray(close, dtype=float), np.asarray(depth, dtype=float)
+    out, hit = [], False
+    for i in range(len(c)):
+        if d[i] >= -1e-9:
+            hit = False
+        elif not hit and d[i] <= level + 1e-9:
+            hit = True
+            if i + BARS_1Y < len(c):
+                out.append(float(c[i + BARS_1Y] / c[i] - 1))
+    return out
+
+
+def group_cases(rows: list[tuple]) -> dict:
+    """묶음의 단계별 하락 사례(화면 전용 - 칩 판단에는 쓰지 않는다). rows = [(종가, 낙폭, 단계 기준 백분위)].
+    종목마다 자기 1·2·3단계 선에 처음 닿은 날로 세어 합친다. 반환: {"1": {n 하락 수, up 1년 뒤 산 값 이상이던 수, med 가운데 값,
+    tickers 사례가 있는 종목 수}, ...} - 사례가 없는 단계는 넣지 않는다."""
+    out: dict = {}
+    for st, key in (("1", "p50"), ("2", "p25"), ("3", "p10")):
+        rets, tick = [], 0
+        for close, depth, pct in rows:
+            if not pct or (key == "p10" and pct.get("count", 0) < mdd.MIN_EPISODES_FOR_P10):
+                continue
+            r = line_cases(close, depth, pct[key])
+            rets += r
+            tick += bool(r)
+        if rets:
+            f = np.array(rets)
+            out[st] = {"n": len(f), "up": int(np.sum(f >= 0)), "med": _r(np.median(f)), "tickers": tick}
+    return out
+
+
 def compare(ev: dict, base: dict) -> dict:
     """근거 비교어 - 1년 뒤 중앙값: better/same/worse, 손해 확률: lower/same/higher, 6개월 안 15% 넘게 더 빠진 비율:
     more/same/less(차이가 EDGE 안이면 same)."""
