@@ -47,6 +47,12 @@ class LineCasesTest(unittest.TestCase):
         r = bv.line_cases(c, _depth(c), -0.10)
         self.assertEqual(len(r), 2)                                   # 회복 없이 다시 내려간 것·1년이 안 된 마지막 하락은 세지 않음
 
+    def test_line_rounded_at_a_past_trough_still_counts(self):
+        c = np.array([100, 82.0872] + [120] * 260, dtype=float)       # 바닥 -17.9128%, 발행되는 선은 반올림된 -17.91%
+        self.assertEqual(len(bv.line_cases(c, _depth(c), -0.1791)), 1)
+        c = np.array([100, 77.2813] + [120] * 260, dtype=float)       # 바닥 -22.7187%, 선은 더 깊게 반올림된 -22.72%
+        self.assertEqual(len(bv.line_cases(c, _depth(c), -0.2272)), 1)
+
     def test_group_cases_uses_each_tickers_own_line(self):
         a = np.array([100, 90] + [120] * 260, dtype=float)
         b = np.array([100, 70] + [60] * 260, dtype=float)

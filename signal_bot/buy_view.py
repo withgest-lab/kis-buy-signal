@@ -478,7 +478,9 @@ def hot_release(close: np.ndarray, limit: float = HOT_NET_1Y) -> Optional[dict]:
 def line_cases(close: np.ndarray, depth: np.ndarray, level: float) -> list[float]:
     """낙폭이 level(음수)에 닿은 하락들의 1년 뒤 수익률 - 하락 한 번(신고가 → 다음 신고가) = 사례 하나, 그 하락에서 처음 닿은 날
     종가에 산 것으로 본다. 1년이 안 된 하락은 뺀다. 화면의 이 종목 사례(portfolio signals/drop-cases.js findCases)와 같은 규칙."""
-    c, d = np.asarray(close, dtype=float), np.asarray(depth, dtype=float)
+    c = np.asarray(close, dtype=float)
+    # 단계 선·발행 낙폭과 같은 소수 4자리로 맞춰 견준다 - 선이 과거 바닥과 겹칠 때 반올림 차이로 그 하락을 놓치지 않게(화면과 같은 수)
+    d = np.round(np.asarray(depth, dtype=float), 4)
     out, hit = [], False
     for i in range(len(c)):
         if d[i] >= -1e-9:
