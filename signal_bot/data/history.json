@@ -904004,11 +904004,11 @@
       "symb": "BTC",
       "name": "Bitcoin 현물(USD)",
       "currency": "USD",
-      "date": "2026-12-24",
-      "close": 49181.35,
-      "pct_chg": 4.63,
+      "date": "2026-12-25",
+      "close": 49873.28,
+      "pct_chg": 1.41,
       "market_regime": "하락장",
-      "depth": -0.6057,
+      "depth": -0.6001,
       "rolling_high": 124720.09,
       "stage": 3,
       "percentiles": {
@@ -904024,21 +904024,21 @@
       "is_record_drawdown": false,
       "timeframes": {
         "daily": {
-          "rsi": 41.1,
-          "mfi": 37.1,
+          "rsi": 43.0,
+          "mfi": 57.8,
           "divergence": false,
           "rsi_oversold": false,
           "mfi_oversold": false
         },
         "weekly": {
-          "rsi": 31.7,
-          "mfi": 20.8,
+          "rsi": 32.6,
+          "mfi": 21.4,
           "divergence": false,
           "rsi_oversold": false,
           "mfi_oversold": false
         },
         "monthly": {
-          "rsi": 39.1,
+          "rsi": 39.4,
           "mfi": 22.9,
           "divergence": false,
           "rsi_oversold": false,
